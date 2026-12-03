@@ -1,0 +1,83 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.25,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 7108216,
+    "fog_color": 6515564,
+    "water_color": 1584968,
+    "water_fog_color": 527906,
+    "grass_color": 4015426,
+    "foliage_color": 3554364,
+    "ambient_sound": "palimpsest:ambient_vertical"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "palimpsest:duct_leech",
+        "weight": 99,
+        "minCount": 2,
+        "maxCount": 6
+      },
+      {
+        "type": "palimpsest:safeguard_hound",
+        "weight": 81,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "palimpsest:maintenance_crawler_rig",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:colossus_builder_mk2",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [
+      {
+        "type": "palimpsest:vent_crawler",
+        "weight": 44,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "palimpsest:builder",
+        "weight": 16,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:path_builder",
+        "weight": 22,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "palimpsest:sector_survivor",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_merchant",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

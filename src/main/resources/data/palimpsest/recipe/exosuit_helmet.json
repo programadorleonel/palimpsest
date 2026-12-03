@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SSS",
+    "BDB"
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    }
+  },
+  "result": {
+    "id": "palimpsest:exosuit_helmet",
+    "count": 1
+  }
+}

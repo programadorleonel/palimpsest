@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "palimpsest:brass_gearwork"
+    }
+  ],
+  "result": {
+    "id": "palimpsest:brass_alloy",
+    "count": 4
+  }
+}

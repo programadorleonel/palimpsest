@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "palimpsest:dark_structural_steel"
+    }
+  ],
+  "result": {
+    "id": "palimpsest:structural_scrap",
+    "count": 4
+  }
+}

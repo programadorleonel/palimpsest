@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_hydraulic_plate"
+    }
+  },
+  "result": {
+    "id": "palimpsest:hydraulic_diver_helmet",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "SSD",
+    " SE",
+    "S  "
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "E": {
+      "item": "palimpsest:energy_cell"
+    }
+  },
+  "result": {
+    "id": "palimpsest:plasma_drill",
+    "count": 1
+  }
+}

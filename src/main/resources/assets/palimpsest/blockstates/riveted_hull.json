@@ -1,0 +1,32 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "palimpsest:block/riveted_hull",
+        "weight": 46
+      },
+      {
+        "model": "palimpsest:block/riveted_hull",
+        "weight": 12,
+        "y": 90
+      },
+      {
+        "model": "palimpsest:block/riveted_hull_v1",
+        "weight": 20
+      },
+      {
+        "model": "palimpsest:block/riveted_hull_v1",
+        "weight": 8,
+        "y": 180
+      },
+      {
+        "model": "palimpsest:block/riveted_hull_v2",
+        "weight": 14
+      },
+      {
+        "model": "palimpsest:block/riveted_hull_v3",
+        "weight": 12
+      }
+    ]
+  }
+}

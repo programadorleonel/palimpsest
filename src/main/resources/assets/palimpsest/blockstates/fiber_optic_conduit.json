@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "palimpsest:block/fiber_optic_conduit"
+    }
+  }
+}

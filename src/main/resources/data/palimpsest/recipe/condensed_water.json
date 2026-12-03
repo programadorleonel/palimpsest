@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "palimpsest:purified_algae"
+    },
+    {
+      "item": "palimpsest:condensed_canteen"
+    }
+  ],
+  "result": {
+    "id": "palimpsest:condensed_water",
+    "count": 2
+  }
+}

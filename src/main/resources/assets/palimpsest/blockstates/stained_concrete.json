@@ -1,0 +1,32 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "palimpsest:block/stained_concrete",
+        "weight": 46
+      },
+      {
+        "model": "palimpsest:block/stained_concrete",
+        "weight": 12,
+        "y": 90
+      },
+      {
+        "model": "palimpsest:block/stained_concrete_v1",
+        "weight": 20
+      },
+      {
+        "model": "palimpsest:block/stained_concrete_v1",
+        "weight": 8,
+        "y": 180
+      },
+      {
+        "model": "palimpsest:block/stained_concrete_v2",
+        "weight": 14
+      },
+      {
+        "model": "palimpsest:block/stained_concrete_v3",
+        "weight": 12
+      }
+    ]
+  }
+}

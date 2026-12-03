@@ -1,0 +1,40 @@
+{
+  "variants": {
+    "blueprint=0": {
+      "model": "palimpsest:block/synthesizer_bench"
+    },
+    "blueprint=1": {
+      "model": "palimpsest:block/synthesizer_bench"
+    },
+    "blueprint=2": {
+      "model": "palimpsest:block/synthesizer_bench"
+    },
+    "blueprint=3": {
+      "model": "palimpsest:block/synthesizer_bench"
+    },
+    "blueprint=4": {
+      "model": "palimpsest:block/synthesizer_bench"
+    },
+    "blueprint=5": {
+      "model": "palimpsest:block/synthesizer_bench"
+    },
+    "blueprint=6": {
+      "model": "palimpsest:block/synthesizer_bench"
+    },
+    "blueprint=7": {
+      "model": "palimpsest:block/synthesizer_bench"
+    },
+    "blueprint=8": {
+      "model": "palimpsest:block/synthesizer_bench"
+    },
+    "blueprint=9": {
+      "model": "palimpsest:block/synthesizer_bench"
+    },
+    "blueprint=10": {
+      "model": "palimpsest:block/synthesizer_bench"
+    },
+    "blueprint=11": {
+      "model": "palimpsest:block/synthesizer_bench"
+    }
+  }
+}

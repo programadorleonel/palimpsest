@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "DDC",
+    "SQS",
+    "  S"
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    },
+    "C": {
+      "item": "palimpsest:silicon_conduit"
+    }
+  },
+  "result": {
+    "id": "palimpsest:silicon_shard_rifle",
+    "count": 1
+  }
+}

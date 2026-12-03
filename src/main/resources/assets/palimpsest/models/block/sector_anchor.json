@@ -1,0 +1,74 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "anchor": "palimpsest:block/sector_anchor",
+    "steel": "palimpsest:block/dark_structural_steel",
+    "particle": "palimpsest:block/sector_anchor"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        4,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#steel"
+        },
+        "south": {
+          "texture": "#steel"
+        },
+        "east": {
+          "texture": "#steel"
+        },
+        "west": {
+          "texture": "#steel"
+        },
+        "up": {
+          "texture": "#steel"
+        },
+        "down": {
+          "texture": "#steel"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4,
+        4
+      ],
+      "to": [
+        12,
+        13,
+        12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#anchor"
+        },
+        "south": {
+          "texture": "#anchor"
+        },
+        "east": {
+          "texture": "#anchor"
+        },
+        "west": {
+          "texture": "#anchor"
+        },
+        "up": {
+          "texture": "#anchor"
+        },
+        "down": {
+          "texture": "#anchor"
+        }
+      }
+    }
+  ]
+}

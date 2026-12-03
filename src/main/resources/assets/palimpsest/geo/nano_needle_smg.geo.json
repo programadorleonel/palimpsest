@@ -1,0 +1,153 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.nano_needle_smg",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3.2,
+        "visible_bounds_height": 2.4,
+        "visible_bounds_offset": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "weapon_body",
+          "parent": "root",
+          "pivot": [
+            0,
+            6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.4,
+                0,
+                1.5
+              ],
+              "size": [
+                2.8,
+                5.2,
+                2.6
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            },
+            {
+              "origin": [
+                -1.8,
+                5.0,
+                -9.0
+              ],
+              "size": [
+                3.6,
+                3.8,
+                14.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bolt_slide",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            8.2,
+            -3.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.2,
+                7.2,
+                -8.5
+              ],
+              "size": [
+                4.4,
+                2.0,
+                9.5
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mag_clip",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            3.0,
+            -4.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.2,
+                0.5,
+                -5.5
+              ],
+              "size": [
+                2.4,
+                5.0,
+                3.0
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "emitter_core",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            7.0,
+            -10.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.9,
+                6.4,
+                -14.0
+              ],
+              "size": [
+                1.8,
+                1.4,
+                7.5
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

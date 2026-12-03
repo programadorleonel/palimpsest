@@ -1,0 +1,395 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.molecular_saw.idle": {
+      "animation_length": 0.8,
+      "loop": true,
+      "bones": {
+        "saw_disc": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "linear"
+            },
+            "0.4": {
+              "vector": [
+                -180,
+                0,
+                0
+              ],
+              "easing": "linear"
+            },
+            "0.8": {
+              "vector": [
+                -360,
+                0,
+                0
+              ],
+              "easing": "linear"
+            }
+          }
+        },
+        "weapon_body": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                0.1,
+                0.15,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                -0.1,
+                -0.1,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.molecular_saw.draw": {
+      "animation_length": 0.42,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                36,
+                -24,
+                18
+              ],
+              "easing": "easeOutCubic"
+            },
+            "0.4": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "saw_disc": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "linear"
+            },
+            "0.4": {
+              "vector": [
+                -720,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.08": {
+          "effect": "mech_charge"
+        }
+      }
+    },
+    "animation.molecular_saw.fire": {
+      "animation_length": 0.45,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.1": {
+              "vector": [
+                12,
+                -18,
+                -28
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.28": {
+              "vector": [
+                -6,
+                16,
+                22
+              ],
+              "easing": "easeInOutQuad"
+            },
+            "0.44": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          },
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.14": {
+              "vector": [
+                0,
+                -0.6,
+                -4.5
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.44": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "saw_disc": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "linear"
+            },
+            "0.44": {
+              "vector": [
+                -1080,
+                0,
+                0
+              ],
+              "easing": "linear"
+            }
+          }
+        },
+        "guard_hood": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.12": {
+              "vector": [
+                14,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.42": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.04": {
+          "effect": "weld"
+        }
+      },
+      "particle_effects": {
+        "0.08": {
+          "effect": "spark_burst",
+          "locator": ""
+        }
+      }
+    },
+    "animation.molecular_saw.reload": {
+      "animation_length": 0.9,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.3": {
+              "vector": [
+                -24,
+                18,
+                -32
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.88": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "guard_hood": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.3": {
+              "vector": [
+                38,
+                0,
+                0
+              ],
+              "easing": "easeOutCubic"
+            },
+            "0.75": {
+              "vector": [
+                38,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.88": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.25": {
+          "effect": "gbe_charge"
+        }
+      },
+      "particle_effects": {
+        "0.7": {
+          "effect": "spark_burst",
+          "locator": ""
+        }
+      }
+    },
+    "animation.molecular_saw.mode_switch": {
+      "animation_length": 0.55,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                0,
+                0,
+                90
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.52": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutCubic"
+            }
+          }
+        },
+        "saw_disc": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "linear"
+            },
+            "0.52": {
+              "vector": [
+                -720,
+                0,
+                0
+              ],
+              "easing": "linear"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.1": {
+          "effect": "gbe_charge"
+        }
+      },
+      "particle_effects": {
+        "0.2": {
+          "effect": "spark_burst",
+          "locator": ""
+        }
+      }
+    }
+  }
+}

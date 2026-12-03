@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    "MEM",
+    " M "
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:memory_shard"
+    },
+    "E": {
+      "item": "palimpsest:energy_cell"
+    }
+  },
+  "result": {
+    "id": "palimpsest:gene_injector",
+    "count": 1
+  }
+}

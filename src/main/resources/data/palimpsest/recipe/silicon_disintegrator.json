@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMQ",
+    "MDM",
+    " SS"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_silicon_chitin"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:silicon_disintegrator",
+    "count": 1
+  }
+}

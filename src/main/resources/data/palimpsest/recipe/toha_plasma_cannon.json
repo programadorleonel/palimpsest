@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "MQC",
+    "SS "
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_toha_core"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    },
+    "C": {
+      "item": "palimpsest:energy_cell"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:toha_plasma_cannon",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "M M",
+    "MSM",
+    "MMM"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_holo_prism"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:holo_phase_chestplate",
+    "count": 1
+  }
+}

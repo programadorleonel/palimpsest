@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " C ",
+    "SBS",
+    "SSS"
+  ],
+  "key": {
+    "C": {
+      "item": "palimpsest:data_conductor"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:builder_schematic_beacon",
+    "count": 1
+  }
+}

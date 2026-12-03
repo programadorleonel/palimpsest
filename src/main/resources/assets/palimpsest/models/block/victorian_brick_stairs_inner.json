@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "palimpsest:block/soot_brick",
+    "top": "palimpsest:block/soot_brick",
+    "side": "palimpsest:block/soot_brick"
+  }
+}

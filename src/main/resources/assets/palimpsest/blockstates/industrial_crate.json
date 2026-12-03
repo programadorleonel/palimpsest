@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "looted=false": {
+      "model": "palimpsest:block/industrial_crate"
+    },
+    "looted=true": {
+      "model": "palimpsest:block/industrial_crate_looted"
+    }
+  }
+}

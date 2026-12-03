@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:industrial_fabricator",
+    "count": 1
+  }
+}

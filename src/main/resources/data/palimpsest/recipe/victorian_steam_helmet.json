@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_pressurized_bronze"
+    }
+  },
+  "result": {
+    "id": "palimpsest:victorian_steam_helmet",
+    "count": 1
+  }
+}

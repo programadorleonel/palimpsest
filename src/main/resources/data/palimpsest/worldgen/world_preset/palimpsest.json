@@ -1,0 +1,54 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "palimpsest:megastructure",
+      "generator": {
+        "type": "palimpsest:megastructure",
+        "biome_source": {
+          "type": "palimpsest:sector_biomes",
+          "biomes": {
+            "brutalist_industrial": "palimpsest:brutalist_industrial",
+            "classical_ruins": "palimpsest:classical_ruins",
+            "gothic_victorian": "palimpsest:gothic_victorian",
+            "aquatic_aqueducts": "palimpsest:aquatic_aqueducts",
+            "vertical_elevators": "palimpsest:vertical_elevators",
+            "labyrinth_stairs": "palimpsest:labyrinth_stairs",
+            "abyssal_void": "palimpsest:abyssal_void",
+            "megadeck_expanse": "palimpsest:megadeck_expanse",
+            "monolith_field": "palimpsest:monolith_field",
+            "conduit_jungle": "palimpsest:conduit_jungle",
+            "tectonic_fissure": "palimpsest:tectonic_fissure",
+            "service_shafts": "palimpsest:service_shafts",
+            "holographic_sector": "palimpsest:holographic_sector",
+            "corrupted_infection": "palimpsest:corrupted_infection",
+            "cyber_megacity": "palimpsest:cyber_megacity",
+            "ivory_citadel": "palimpsest:ivory_citadel",
+            "black_horizon": "palimpsest:black_horizon",
+            "obsidian_expanse": "palimpsest:obsidian_expanse"
+          }
+        }
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "preset": "minecraft:nether"
+        },
+        "settings": "minecraft:nether"
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:the_end"
+        },
+        "settings": "minecraft:end"
+      }
+    }
+  }
+}

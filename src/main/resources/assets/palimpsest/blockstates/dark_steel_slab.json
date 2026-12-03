@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "palimpsest:block/dark_steel_slab"
+    },
+    "type=double": {
+      "model": "palimpsest:block/dark_structural_steel"
+    },
+    "type=top": {
+      "model": "palimpsest:block/dark_steel_slab_top"
+    }
+  }
+}

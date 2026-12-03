@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "MQM",
+    " S "
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_tectonic_slate"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:gravity_hammer",
+    "count": 1
+  }
+}

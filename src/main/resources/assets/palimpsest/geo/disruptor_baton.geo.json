@@ -1,0 +1,153 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.disruptor_baton",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3.2,
+        "visible_bounds_height": 2.4,
+        "visible_bounds_offset": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "weapon_body",
+          "parent": "root",
+          "pivot": [
+            0,
+            4,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.2,
+                -5.0,
+                -1.2
+              ],
+              "size": [
+                2.4,
+                22.0,
+                2.4
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            },
+            {
+              "origin": [
+                -2.7,
+                16.0,
+                -3.8
+              ],
+              "size": [
+                5.4,
+                7.2,
+                7.6
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "piston_left",
+          "parent": "weapon_body",
+          "pivot": [
+            -3.2,
+            19.6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.7,
+                16.8,
+                -3.2
+              ],
+              "size": [
+                2.0,
+                5.8,
+                6.4
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "piston_right",
+          "parent": "weapon_body",
+          "pivot": [
+            3.2,
+            19.6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                2.7,
+                16.8,
+                -3.2
+              ],
+              "size": [
+                2.0,
+                5.8,
+                6.4
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "emitter_core",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            19.6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.2,
+                17.4,
+                -4.4
+              ],
+              "size": [
+                4.4,
+                4.4,
+                8.8
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

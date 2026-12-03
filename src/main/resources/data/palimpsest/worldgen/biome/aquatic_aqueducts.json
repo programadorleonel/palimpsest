@@ -1,0 +1,77 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.25,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 7505032,
+    "fog_color": 7176064,
+    "water_color": 661026,
+    "water_fog_color": 265232,
+    "grass_color": 3364428,
+    "foliage_color": 2905668,
+    "ambient_sound": "palimpsest:ambient_aquatic"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "palimpsest:aqueduct_stalker",
+        "weight": 104,
+        "minCount": 2,
+        "maxCount": 6
+      },
+      {
+        "type": "palimpsest:abyssal_medusa",
+        "weight": 64,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "palimpsest:maintenance_crawler_rig",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [
+      {
+        "type": "palimpsest:biolum_ray",
+        "weight": 54,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "palimpsest:builder",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:path_builder",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_survivor",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_merchant",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

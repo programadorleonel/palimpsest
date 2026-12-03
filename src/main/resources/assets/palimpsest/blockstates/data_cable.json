@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "palimpsest:block/data_cable",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "palimpsest:block/data_cable"
+    },
+    "axis=z": {
+      "model": "palimpsest:block/data_cable",
+      "x": 90
+    }
+  }
+}

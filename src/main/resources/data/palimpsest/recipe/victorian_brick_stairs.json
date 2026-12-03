@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "palimpsest:soot_brick"
+    }
+  },
+  "result": {
+    "id": "palimpsest:victorian_brick_stairs",
+    "count": 4
+  }
+}

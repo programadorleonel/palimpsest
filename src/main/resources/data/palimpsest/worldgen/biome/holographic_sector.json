@@ -1,0 +1,89 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.4,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 3172712,
+    "fog_color": 2714728,
+    "water_color": 3059668,
+    "water_fog_color": 1068112,
+    "grass_color": 5891820,
+    "foliage_color": 4908016,
+    "ambient_sound": "palimpsest:ambient_brutalist"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "palimpsest:holo_mimic",
+        "weight": 90,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "palimpsest:holo_sentinel",
+        "weight": 82,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "palimpsest:safeguard_goliath",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:maintenance_crawler_rig",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [
+      {
+        "type": "palimpsest:holo_wisp",
+        "weight": 48,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "palimpsest:data_jelly",
+        "weight": 42,
+        "minCount": 2,
+        "maxCount": 3
+      },
+      {
+        "type": "palimpsest:builder",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:path_builder",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_survivor",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_merchant",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

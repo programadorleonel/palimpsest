@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,inspected=false": {
+      "model": "palimpsest:block/dormant_builder_chassis"
+    },
+    "facing=north,inspected=true": {
+      "model": "palimpsest:block/dormant_builder_chassis_empty"
+    },
+    "facing=east,inspected=false": {
+      "model": "palimpsest:block/dormant_builder_chassis",
+      "y": 90
+    },
+    "facing=east,inspected=true": {
+      "model": "palimpsest:block/dormant_builder_chassis_empty",
+      "y": 90
+    },
+    "facing=south,inspected=false": {
+      "model": "palimpsest:block/dormant_builder_chassis",
+      "y": 180
+    },
+    "facing=south,inspected=true": {
+      "model": "palimpsest:block/dormant_builder_chassis_empty",
+      "y": 180
+    },
+    "facing=west,inspected=false": {
+      "model": "palimpsest:block/dormant_builder_chassis",
+      "y": 270
+    },
+    "facing=west,inspected=true": {
+      "model": "palimpsest:block/dormant_builder_chassis_empty",
+      "y": 270
+    }
+  }
+}

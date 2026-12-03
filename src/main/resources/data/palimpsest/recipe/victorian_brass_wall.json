@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "palimpsest:brass_gearwork"
+    }
+  },
+  "result": {
+    "id": "palimpsest:victorian_brass_wall",
+    "count": 6
+  }
+}

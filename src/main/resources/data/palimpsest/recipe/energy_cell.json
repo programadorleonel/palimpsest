@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " B ",
+    "D D",
+    " B "
+  ],
+  "key": {
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    }
+  },
+  "result": {
+    "id": "palimpsest:energy_cell",
+    "count": 2
+  }
+}

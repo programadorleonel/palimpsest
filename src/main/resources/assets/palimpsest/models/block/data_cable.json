@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "palimpsest:block/data_cable_top",
+    "side": "palimpsest:block/data_cable_side"
+  }
+}

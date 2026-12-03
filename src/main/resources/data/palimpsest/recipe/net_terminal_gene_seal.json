@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " Q ",
+    "QKQ",
+    " D "
+  ],
+  "key": {
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    },
+    "K": {
+      "item": "palimpsest:net_terminal_keycard"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    }
+  },
+  "result": {
+    "id": "palimpsest:net_terminal_gene_seal",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "palimpsest:data_cable"
+    }
+  ],
+  "result": {
+    "id": "palimpsest:data_conductor",
+    "count": 3
+  }
+}

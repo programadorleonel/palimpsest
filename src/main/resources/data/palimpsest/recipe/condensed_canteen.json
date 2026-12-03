@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " B ",
+    "SAS",
+    " S "
+  ],
+  "key": {
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "A": {
+      "item": "palimpsest:purified_algae"
+    }
+  },
+  "result": {
+    "id": "palimpsest:condensed_canteen",
+    "count": 1
+  }
+}

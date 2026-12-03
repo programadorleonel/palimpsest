@@ -1,0 +1,95 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.6,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 4856910,
+    "fog_color": 4397638,
+    "water_color": 6954572,
+    "water_fog_color": 3344432,
+    "grass_color": 8532324,
+    "foliage_color": 7612762,
+    "ambient_sound": "palimpsest:ambient_abyssal"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "palimpsest:infected_husk",
+        "weight": 79,
+        "minCount": 2,
+        "maxCount": 6
+      },
+      {
+        "type": "palimpsest:glitch_phantom",
+        "weight": 75,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "palimpsest:corrupted_drone",
+        "weight": 68,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "palimpsest:silicon_assassin",
+        "weight": 61,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "palimpsest:safeguard_goliath",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:ruined_titan_automaton",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [
+      {
+        "type": "palimpsest:spore_drifter",
+        "weight": 50,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "palimpsest:builder",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:path_builder",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_survivor",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_merchant",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

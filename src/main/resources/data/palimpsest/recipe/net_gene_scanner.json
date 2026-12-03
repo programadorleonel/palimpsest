@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " C ",
+    "SQR",
+    " S "
+  ],
+  "key": {
+    "C": {
+      "item": "palimpsest:data_conductor"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "Q": {
+      "item": "palimpsest:energy_cell"
+    },
+    "R": {
+      "item": "palimpsest:brass_alloy"
+    }
+  },
+  "result": {
+    "id": "palimpsest:net_gene_scanner",
+    "count": 1
+  }
+}

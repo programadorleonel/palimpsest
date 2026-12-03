@@ -1,0 +1,153 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.photon_glaive",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3.2,
+        "visible_bounds_height": 2.4,
+        "visible_bounds_offset": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "weapon_body",
+          "parent": "root",
+          "pivot": [
+            0,
+            5,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.2,
+                -5.0,
+                -1.2
+              ],
+              "size": [
+                2.4,
+                15.0,
+                2.4
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            },
+            {
+              "origin": [
+                -1.8,
+                10.5,
+                -1.8
+              ],
+              "size": [
+                3.6,
+                4.0,
+                3.6
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "guard_l",
+          "parent": "weapon_body",
+          "pivot": [
+            -2.2,
+            12.5,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.8,
+                11.5,
+                -1.5
+              ],
+              "size": [
+                3.2,
+                2.0,
+                3.0
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "guard_r",
+          "parent": "weapon_body",
+          "pivot": [
+            2.2,
+            12.5,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.6,
+                11.5,
+                -1.5
+              ],
+              "size": [
+                3.2,
+                2.0,
+                3.0
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "emitter_core",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            14.0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.7,
+                14.0,
+                -1.6
+              ],
+              "size": [
+                1.4,
+                21.0,
+                3.2
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

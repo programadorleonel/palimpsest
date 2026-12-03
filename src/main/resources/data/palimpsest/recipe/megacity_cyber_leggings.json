@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M",
+    "S S"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_megacity_fiber"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:megacity_cyber_leggings",
+    "count": 1
+  }
+}

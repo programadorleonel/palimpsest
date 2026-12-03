@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " B ",
+    "DQD",
+    " S "
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    }
+  },
+  "result": {
+    "id": "palimpsest:resonance_cannon",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SBS",
+    "BQB",
+    "SBS"
+  ],
+  "key": {
+    "Q": {
+      "item": "palimpsest:energy_cell"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    }
+  },
+  "result": {
+    "id": "palimpsest:kinetic_breach_charge",
+    "count": 4
+  }
+}

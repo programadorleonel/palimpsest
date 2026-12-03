@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_fisher_mesh"
+    }
+  },
+  "result": {
+    "id": "palimpsest:electro_fisher_helmet",
+    "count": 1
+  }
+}

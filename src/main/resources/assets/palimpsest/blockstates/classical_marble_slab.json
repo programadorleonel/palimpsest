@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "palimpsest:block/classical_marble_slab"
+    },
+    "type=double": {
+      "model": "palimpsest:block/classical_marble"
+    },
+    "type=top": {
+      "model": "palimpsest:block/classical_marble_slab_top"
+    }
+  }
+}

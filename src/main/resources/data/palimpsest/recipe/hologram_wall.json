@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SDS",
+    "DGD",
+    "SDS"
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "G": {
+      "item": "palimpsest:glowing_conduit"
+    }
+  },
+  "result": {
+    "id": "palimpsest:hologram_wall",
+    "count": 2
+  }
+}

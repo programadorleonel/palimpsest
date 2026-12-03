@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M",
+    "S S"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_toha_core"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:toha_heavy_leggings",
+    "count": 1
+  }
+}

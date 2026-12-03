@@ -1,0 +1,315 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.silicon_beetle",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 1.6,
+        "visible_bounds_height": 1.2,
+        "visible_bounds_offset": [
+          0,
+          0.6,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "carapace",
+          "parent": "root",
+          "pivot": [
+            0,
+            5,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5.5,
+                3.5,
+                -6
+              ],
+              "size": [
+                11,
+                5.5,
+                13
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -4,
+                8.5,
+                -4
+              ],
+              "size": [
+                8,
+                2.0,
+                10
+              ],
+              "uv": [
+                28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "carapace",
+          "pivot": [
+            0,
+            5,
+            -6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.5,
+                3.5,
+                -10
+              ],
+              "size": [
+                7,
+                4.0,
+                4.5
+              ],
+              "uv": [
+                0,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mandible_l",
+          "parent": "head",
+          "pivot": [
+            2.2,
+            4.5,
+            -10
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.6,
+                3.8,
+                -14
+              ],
+              "size": [
+                1.6,
+                1.6,
+                4.5
+              ],
+              "uv": [
+                28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "mandible_r",
+          "parent": "head",
+          "pivot": [
+            -2.2,
+            4.5,
+            -10
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.2,
+                3.8,
+                -14
+              ],
+              "size": [
+                1.6,
+                1.6,
+                4.5
+              ],
+              "uv": [
+                28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_l1",
+          "parent": "carapace",
+          "pivot": [
+            5.5,
+            4.5,
+            -3.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.5,
+                0,
+                -4.5
+              ],
+              "size": [
+                3.5,
+                4.5,
+                2
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_l2",
+          "parent": "carapace",
+          "pivot": [
+            5.5,
+            4.5,
+            0.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.5,
+                0,
+                -0.5
+              ],
+              "size": [
+                3.5,
+                4.5,
+                2
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_l3",
+          "parent": "carapace",
+          "pivot": [
+            5.5,
+            4.5,
+            4.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                5.5,
+                0,
+                3.5
+              ],
+              "size": [
+                3.5,
+                4.5,
+                2
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_r1",
+          "parent": "carapace",
+          "pivot": [
+            -5.5,
+            4.5,
+            -3.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9,
+                0,
+                -4.5
+              ],
+              "size": [
+                3.5,
+                4.5,
+                2
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_r2",
+          "parent": "carapace",
+          "pivot": [
+            -5.5,
+            4.5,
+            0.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9,
+                0,
+                -0.5
+              ],
+              "size": [
+                3.5,
+                4.5,
+                2
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_r3",
+          "parent": "carapace",
+          "pivot": [
+            -5.5,
+            4.5,
+            4.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9,
+                0,
+                3.5
+              ],
+              "size": [
+                3.5,
+                4.5,
+                2
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

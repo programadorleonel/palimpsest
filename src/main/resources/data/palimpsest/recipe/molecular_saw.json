@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MM ",
+    "MBM",
+    "SC "
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_brutalist_alloy"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "C": {
+      "item": "palimpsest:energy_cell"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:molecular_saw",
+    "count": 1
+  }
+}

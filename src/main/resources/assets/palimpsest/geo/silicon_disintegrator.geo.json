@@ -1,0 +1,244 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.silicon_disintegrator",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3.2,
+        "visible_bounds_height": 2.4,
+        "visible_bounds_offset": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "weapon_body",
+          "parent": "root",
+          "pivot": [
+            0,
+            6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.7,
+                0,
+                3.0
+              ],
+              "size": [
+                3.4,
+                5.8,
+                3.0
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            },
+            {
+              "origin": [
+                -2.2,
+                5.4,
+                -4.5
+              ],
+              "size": [
+                4.4,
+                4.2,
+                14.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -2.8,
+                4.0,
+                -2.5
+              ],
+              "size": [
+                5.6,
+                3.2,
+                4.5
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "accel_ring",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            7.6,
+            -11.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.4,
+                4.6,
+                -13.0
+              ],
+              "size": [
+                6.8,
+                1.4,
+                3.0
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -3.4,
+                9.2,
+                -13.0
+              ],
+              "size": [
+                6.8,
+                1.4,
+                3.0
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -3.4,
+                6.0,
+                -13.0
+              ],
+              "size": [
+                1.4,
+                3.2,
+                3.0
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            },
+            {
+              "origin": [
+                2.0,
+                6.0,
+                -13.0
+              ],
+              "size": [
+                1.4,
+                3.2,
+                3.0
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "rail_left",
+          "parent": "weapon_body",
+          "pivot": [
+            -2.2,
+            7.5,
+            -10.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.0,
+                6.4,
+                -21.5
+              ],
+              "size": [
+                1.4,
+                2.4,
+                19.0
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "rail_right",
+          "parent": "weapon_body",
+          "pivot": [
+            2.2,
+            7.5,
+            -10.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                1.6,
+                6.4,
+                -21.5
+              ],
+              "size": [
+                1.4,
+                2.4,
+                19.0
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "emitter_core",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            7.6,
+            -12.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.9,
+                7.0,
+                -20.5
+              ],
+              "size": [
+                1.8,
+                1.4,
+                17.5
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

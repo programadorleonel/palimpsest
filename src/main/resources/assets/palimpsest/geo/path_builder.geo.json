@@ -1,0 +1,483 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.path_builder",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2.6,
+        "visible_bounds_height": 2.8,
+        "visible_bounds_offset": [
+          0,
+          1.4,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "chassis",
+          "parent": "root",
+          "pivot": [
+            0,
+            16,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -7,
+                13,
+                -7
+              ],
+              "size": [
+                14,
+                8,
+                14
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -5,
+                21,
+                -4
+              ],
+              "size": [
+                10,
+                4,
+                10
+              ],
+              "uv": [
+                0,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "sensor_head",
+          "parent": "chassis",
+          "pivot": [
+            0,
+            19,
+            -7
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                16,
+                -12
+              ],
+              "size": [
+                8,
+                6,
+                6
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -3,
+                18,
+                -13
+              ],
+              "size": [
+                6,
+                2.2,
+                1.5
+              ],
+              "uv": [
+                28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "hopper_drum",
+          "parent": "chassis",
+          "pivot": [
+            0,
+            26,
+            4
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -5,
+                23,
+                0
+              ],
+              "size": [
+                10,
+                7,
+                9
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            },
+            {
+              "origin": [
+                -3.5,
+                25,
+                1.5
+              ],
+              "size": [
+                7,
+                3,
+                6
+              ],
+              "uv": [
+                28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "crane_l",
+          "parent": "chassis",
+          "pivot": [
+            7,
+            19,
+            -3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                6,
+                17,
+                -14
+              ],
+              "size": [
+                3,
+                3.5,
+                13
+              ],
+              "uv": [
+                0,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "welder_l",
+          "parent": "crane_l",
+          "pivot": [
+            7.5,
+            18,
+            -14
+          ],
+          "cubes": [
+            {
+              "origin": [
+                6.5,
+                12,
+                -20
+              ],
+              "size": [
+                2.2,
+                7,
+                7
+              ],
+              "uv": [
+                28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "crane_r",
+          "parent": "chassis",
+          "pivot": [
+            -7,
+            19,
+            -3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9,
+                17,
+                -14
+              ],
+              "size": [
+                3,
+                3.5,
+                13
+              ],
+              "uv": [
+                0,
+                18
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "welder_r",
+          "parent": "crane_r",
+          "pivot": [
+            -7.5,
+            18,
+            -14
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8.7,
+                12,
+                -20
+              ],
+              "size": [
+                2.2,
+                7,
+                7
+              ],
+              "uv": [
+                28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_fl",
+          "parent": "chassis",
+          "pivot": [
+            7,
+            14,
+            -5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7,
+                12,
+                -6.5
+              ],
+              "size": [
+                6,
+                3,
+                3
+              ],
+              "uv": [
+                0,
+                36
+              ],
+              "rotation": [
+                0,
+                0,
+                -25
+              ],
+              "pivot": [
+                7,
+                14,
+                -5
+              ]
+            },
+            {
+              "origin": [
+                11,
+                0,
+                -6.2
+              ],
+              "size": [
+                2.8,
+                14,
+                2.8
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_fr",
+          "parent": "chassis",
+          "pivot": [
+            -7,
+            14,
+            -5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13,
+                12,
+                -6.5
+              ],
+              "size": [
+                6,
+                3,
+                3
+              ],
+              "uv": [
+                0,
+                36
+              ],
+              "mirror": true,
+              "rotation": [
+                0,
+                0,
+                25
+              ],
+              "pivot": [
+                -7,
+                14,
+                -5
+              ]
+            },
+            {
+              "origin": [
+                -13.8,
+                0,
+                -6.2
+              ],
+              "size": [
+                2.8,
+                14,
+                2.8
+              ],
+              "uv": [
+                0,
+                36
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "leg_bl",
+          "parent": "chassis",
+          "pivot": [
+            7,
+            14,
+            5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                7,
+                12,
+                3.5
+              ],
+              "size": [
+                6,
+                3,
+                3
+              ],
+              "uv": [
+                0,
+                36
+              ],
+              "rotation": [
+                0,
+                0,
+                -25
+              ],
+              "pivot": [
+                7,
+                14,
+                5
+              ]
+            },
+            {
+              "origin": [
+                11,
+                0,
+                3.8
+              ],
+              "size": [
+                2.8,
+                14,
+                2.8
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "leg_br",
+          "parent": "chassis",
+          "pivot": [
+            -7,
+            14,
+            5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -13,
+                12,
+                3.5
+              ],
+              "size": [
+                6,
+                3,
+                3
+              ],
+              "uv": [
+                0,
+                36
+              ],
+              "mirror": true,
+              "rotation": [
+                0,
+                0,
+                25
+              ],
+              "pivot": [
+                -7,
+                14,
+                5
+              ]
+            },
+            {
+              "origin": [
+                -13.8,
+                0,
+                3.8
+              ],
+              "size": [
+                2.8,
+                14,
+                2.8
+              ],
+              "uv": [
+                0,
+                36
+              ],
+              "mirror": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

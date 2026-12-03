@@ -1,0 +1,33 @@
+profile.HIGH=Alto (Realismo Máximo + FXAA)
+profile.BALANCED=Equilibrado (Recomendado RTX 3050)
+profile.PERFORMANCE=Desempenho (64-128 Chunks / DH)
+
+screen.LIGHTING=Iluminação da Megaestrutura
+screen.PBR=Relevo LabPBR, Reflexos & Sombras
+screen.POST=Anti-Serrilhado (FXAA) & Bloom
+
+option.AMBIENT_BOOST=Iluminação Ambiente Base
+option.AMBIENT_BOOST.comment=Controla a visibilidade mínima nos setores escuros mantendo a atmosfera brutalista.
+option.BLOCKLIGHT_INTENSITY=Intensidade de Luzes/Condutos
+option.BLOCKLIGHT_INTENSITY.comment=Força física de refletores, condutos ciano, braseiros e luzes de setor.
+option.HANDLIGHT_STRENGTH=Luz Dinâmica na Mão
+option.HANDLIGHT_STRENGTH.comment=Iluminação suave emitida por armas 3D e lanternas seguradas.
+option.SECTOR_DEPTH_HAZE=Profundidade Aérea Distante
+option.SECTOR_DEPTH_HAZE.comment=Suave profundidade atmosférica acima de 260m sem neblina perto do jogador.
+
+option.NORMAL_STRENGTH=Relevo LabPBR Suave (_n)
+option.NORMAL_STRENGTH.comment=Intensidade do relevo tridimensional nas texturas (com suavização à distância).
+option.SPECULAR_STRENGTH=Brilho Metálico & Reflexo IBL
+option.SPECULAR_STRENGTH.comment=Intensidade dos reflexos especulares suaves em aço, tubos, mármore e água.
+option.SSAO_SAMPLES=Qualidade das Sombras de Contato (SSAO)
+option.SSAO_SAMPLES.comment=Oclusão ambiental suavizada com filtro bilateral (zero granulado).
+option.SSAO_STRENGTH=Força das Sombras de Contato
+option.HOLO_SCANLINES=Scanlines & Brilho Holográfico
+option.HOLO_SCANLINES.comment=Efeito Fresnel e varredura luminosa nas barreiras e no Setor Holográfico.
+
+option.FXAA_ENABLED=Anti-Serrilhado FXAA 3.11
+option.FXAA_ENABLED.comment=Suaviza bordas serrilhadas em vigas, grades, escadas e armas 3D sem embaçar texturas.
+option.BLOOM_STRENGTH=Intensidade do Bloom HDR
+option.BLOOM_STRENGTH.comment=Brilho suave nos emissivos, neons, condutos e armas/armaduras 3D GeckoLib.
+option.EXPOSURE=Exposição Filmic (ACES)
+option.CONTRAST_CURVE=Contraste Brutalista

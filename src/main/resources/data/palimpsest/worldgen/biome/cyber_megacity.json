@@ -1,0 +1,83 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 1317410,
+    "fog_color": 1712166,
+    "water_color": 1458240,
+    "water_fog_color": 659479,
+    "grass_color": 3495240,
+    "foliage_color": 3034440,
+    "ambient_sound": "palimpsest:ambient_brutalist"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "palimpsest:safeguard_sniper",
+        "weight": 86,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "palimpsest:safeguard_enforcer",
+        "weight": 79,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "palimpsest:safeguard_goliath",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:maintenance_crawler_rig",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [
+      {
+        "type": "palimpsest:micro_welder",
+        "weight": 48,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "palimpsest:builder",
+        "weight": 16,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:path_builder",
+        "weight": 16,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_survivor",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_merchant",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "palimpsest:purified_algae"
+    },
+    {
+      "item": "palimpsest:purified_algae"
+    },
+    {
+      "item": "palimpsest:edible_biolum_mushroom"
+    }
+  ],
+  "result": {
+    "id": "palimpsest:ration_bar",
+    "count": 2
+  }
+}

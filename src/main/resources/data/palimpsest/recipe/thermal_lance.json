@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  M",
+    "MBC",
+    "S  "
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_toha_core"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "C": {
+      "item": "palimpsest:energy_cell"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:thermal_lance",
+    "count": 1
+  }
+}

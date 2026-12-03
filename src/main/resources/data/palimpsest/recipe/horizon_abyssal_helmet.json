@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_horizon_matter"
+    }
+  },
+  "result": {
+    "id": "palimpsest:horizon_abyssal_helmet",
+    "count": 1
+  }
+}

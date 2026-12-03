@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MDM",
+    "MQM",
+    " S "
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_holo_prism"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:tachyon_crossbow",
+    "count": 1
+  }
+}

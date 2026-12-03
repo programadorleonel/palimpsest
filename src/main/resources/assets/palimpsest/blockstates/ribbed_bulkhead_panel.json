@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "palimpsest:block/ribbed_bulkhead_panel"
+    },
+    "facing=east": {
+      "model": "palimpsest:block/ribbed_bulkhead_panel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "palimpsest:block/ribbed_bulkhead_panel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "palimpsest:block/ribbed_bulkhead_panel",
+      "y": 270
+    }
+  }
+}

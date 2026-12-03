@@ -1,0 +1,373 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.colossus_builder_mk2",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 6.5,
+        "visible_bounds_height": 7.5,
+        "visible_bounds_offset": [
+          0,
+          3.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "pelvis",
+          "parent": "root",
+          "pivot": [
+            0,
+            26,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -12,
+                23,
+                -10
+              ],
+              "size": [
+                24,
+                8,
+                20
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "torso",
+          "parent": "pelvis",
+          "pivot": [
+            0,
+            31,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -16,
+                31,
+                -13
+              ],
+              "size": [
+                32,
+                24,
+                26
+              ],
+              "uv": [
+                0,
+                28
+              ]
+            },
+            {
+              "origin": [
+                -11,
+                55,
+                -9
+              ],
+              "size": [
+                22,
+                9,
+                18
+              ],
+              "uv": [
+                0,
+                78
+              ]
+            },
+            {
+              "origin": [
+                -8,
+                36,
+                -15
+              ],
+              "size": [
+                16,
+                12,
+                3
+              ],
+              "uv": [
+                84,
+                20
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "parent": "torso",
+          "pivot": [
+            0,
+            64,
+            -2
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -7,
+                64,
+                -8
+              ],
+              "size": [
+                14,
+                11,
+                14
+              ],
+              "uv": [
+                0,
+                105
+              ]
+            },
+            {
+              "origin": [
+                -6,
+                67,
+                -10
+              ],
+              "size": [
+                12,
+                4,
+                2
+              ],
+              "uv": [
+                84,
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "name": "crane_mast",
+          "parent": "torso",
+          "pivot": [
+            0,
+            62,
+            10
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                60,
+                8
+              ],
+              "size": [
+                8,
+                22,
+                6
+              ],
+              "uv": [
+                48,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -3,
+                78,
+                -6
+              ],
+              "size": [
+                6,
+                5,
+                22
+              ],
+              "uv": [
+                48,
+                80
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_arm",
+          "parent": "torso",
+          "pivot": [
+            18,
+            52,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                16,
+                30,
+                -5
+              ],
+              "size": [
+                9,
+                25,
+                10
+              ],
+              "uv": [
+                48,
+                28
+              ]
+            },
+            {
+              "origin": [
+                17,
+                16,
+                -7
+              ],
+              "size": [
+                7,
+                15,
+                12
+              ],
+              "uv": [
+                84,
+                52
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_arm",
+          "parent": "torso",
+          "pivot": [
+            -18,
+            52,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -25,
+                30,
+                -5
+              ],
+              "size": [
+                9,
+                25,
+                10
+              ],
+              "uv": [
+                48,
+                28
+              ]
+            },
+            {
+              "origin": [
+                -24,
+                16,
+                -7
+              ],
+              "size": [
+                7,
+                15,
+                12
+              ],
+              "uv": [
+                84,
+                52
+              ]
+            }
+          ]
+        },
+        {
+          "name": "left_leg",
+          "parent": "pelvis",
+          "pivot": [
+            9,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4,
+                0,
+                -6
+              ],
+              "size": [
+                10,
+                24,
+                12
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                3,
+                0,
+                -9
+              ],
+              "size": [
+                12,
+                5,
+                16
+              ],
+              "uv": [
+                0,
+                78
+              ]
+            }
+          ]
+        },
+        {
+          "name": "right_leg",
+          "parent": "pelvis",
+          "pivot": [
+            -9,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -14,
+                0,
+                -6
+              ],
+              "size": [
+                10,
+                24,
+                12
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -15,
+                0,
+                -9
+              ],
+              "size": [
+                12,
+                5,
+                16
+              ],
+              "uv": [
+                0,
+                78
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

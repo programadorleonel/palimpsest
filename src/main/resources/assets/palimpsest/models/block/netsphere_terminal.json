@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "palimpsest:block/netsphere_terminal_side",
+    "front": "palimpsest:block/netsphere_terminal_front",
+    "side": "palimpsest:block/netsphere_terminal_side"
+  }
+}

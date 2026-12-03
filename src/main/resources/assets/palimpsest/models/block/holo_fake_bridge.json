@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "palimpsest:block/holo_fake_bridge"
+  },
+  "render_type": "minecraft:translucent"
+}

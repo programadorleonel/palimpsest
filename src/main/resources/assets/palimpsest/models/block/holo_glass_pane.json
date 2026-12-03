@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "palimpsest:block/holo_glass_pane"
+  },
+  "render_type": "minecraft:translucent"
+}

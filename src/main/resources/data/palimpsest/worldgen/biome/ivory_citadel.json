@@ -1,0 +1,77 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 14473942,
+    "fog_color": 13816266,
+    "water_color": 6719118,
+    "water_fog_color": 3030602,
+    "grass_color": 9411458,
+    "foliage_color": 8556666,
+    "ambient_sound": "palimpsest:ambient_classical"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "palimpsest:marble_archer",
+        "weight": 97,
+        "minCount": 2,
+        "maxCount": 5
+      },
+      {
+        "type": "palimpsest:chorus_obelisk",
+        "weight": 68,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "palimpsest:ruined_titan_automaton",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [
+      {
+        "type": "palimpsest:memory_orb",
+        "weight": 46,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "palimpsest:builder",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:path_builder",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_survivor",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_merchant",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

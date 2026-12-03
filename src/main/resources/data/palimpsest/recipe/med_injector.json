@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    " A ",
+    " M "
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "A": {
+      "item": "palimpsest:purified_algae"
+    },
+    "M": {
+      "item": "palimpsest:edible_biolum_mushroom"
+    }
+  },
+  "result": {
+    "id": "palimpsest:med_injector",
+    "count": 2
+  }
+}

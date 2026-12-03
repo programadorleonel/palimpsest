@@ -1,0 +1,32 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "palimpsest:block/reinforced_concrete_slab_block",
+        "weight": 46
+      },
+      {
+        "model": "palimpsest:block/reinforced_concrete_slab_block",
+        "weight": 12,
+        "y": 90
+      },
+      {
+        "model": "palimpsest:block/reinforced_concrete_slab_block_v1",
+        "weight": 20
+      },
+      {
+        "model": "palimpsest:block/reinforced_concrete_slab_block_v1",
+        "weight": 8,
+        "y": 180
+      },
+      {
+        "model": "palimpsest:block/reinforced_concrete_slab_block_v2",
+        "weight": 14
+      },
+      {
+        "model": "palimpsest:block/reinforced_concrete_slab_block_v3",
+        "weight": 12
+      }
+    ]
+  }
+}

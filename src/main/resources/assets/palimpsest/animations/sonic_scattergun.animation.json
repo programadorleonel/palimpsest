@@ -1,0 +1,576 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.sonic_scattergun.idle": {
+      "animation_length": 2.6,
+      "loop": true,
+      "bones": {
+        "weapon_body": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.3": {
+              "vector": [
+                0,
+                0.3,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "2.6": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "vent_left": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.3": {
+              "vector": [
+                0,
+                0,
+                -6
+              ],
+              "easing": "easeInOutSine"
+            },
+            "2.6": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "vent_right": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.3": {
+              "vector": [
+                0,
+                0,
+                6
+              ],
+              "easing": "easeInOutSine"
+            },
+            "2.6": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.sonic_scattergun.draw": {
+      "animation_length": 0.48,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                28,
+                -14,
+                10
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.46": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutBack"
+            }
+          },
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                -5.5,
+                2.5
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.46": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutCubic"
+            }
+          }
+        },
+        "barrel_sleeve": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                5.0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.42": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.08": {
+          "effect": "mech_charge"
+        }
+      }
+    },
+    "animation.sonic_scattergun.fire": {
+      "animation_length": 0.72,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.08": {
+              "vector": [
+                -22,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.68": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          },
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.08": {
+              "vector": [
+                0,
+                0.7,
+                4.2
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.68": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "barrel_sleeve": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.09": {
+              "vector": [
+                0,
+                0,
+                5.5
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.62": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "vent_left": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.14": {
+              "vector": [
+                0,
+                0,
+                -34
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.48": {
+              "vector": [
+                0,
+                0,
+                -28
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.7": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "vent_right": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.14": {
+              "vector": [
+                0,
+                0,
+                34
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.48": {
+              "vector": [
+                0,
+                0,
+                28
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.7": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "emitter_core": {
+          "scale": {
+            "0.0": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.08": {
+              "vector": [
+                1.65,
+                1.65,
+                1.2
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.65": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.05": {
+          "effect": "resonance_pulse"
+        }
+      },
+      "particle_effects": {
+        "0.06": {
+          "effect": "spark_burst",
+          "locator": ""
+        },
+        "0.18": {
+          "effect": "steam_burst",
+          "locator": ""
+        }
+      }
+    },
+    "animation.sonic_scattergun.reload": {
+      "animation_length": 1.1,
+      "bones": {
+        "vent_left": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.25": {
+              "vector": [
+                0,
+                0,
+                -48
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                -48
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.05": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "vent_right": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.25": {
+              "vector": [
+                0,
+                0,
+                48
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.8": {
+              "vector": [
+                0,
+                0,
+                48
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.05": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "barrel_sleeve": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.35": {
+              "vector": [
+                0,
+                0,
+                4.5
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.85": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.2": {
+          "effect": "gbe_charge"
+        },
+        "0.82": {
+          "effect": "scan_charge"
+        }
+      },
+      "particle_effects": {
+        "0.3": {
+          "effect": "steam_burst",
+          "locator": ""
+        }
+      }
+    },
+    "animation.sonic_scattergun.mode_switch": {
+      "animation_length": 0.55,
+      "bones": {
+        "vent_left": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                0,
+                0,
+                -38
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.52": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "vent_right": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                0,
+                0,
+                38
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.52": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "barrel_sleeve": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.48": {
+              "vector": [
+                0,
+                0,
+                180
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.08": {
+          "effect": "gbe_charge"
+        }
+      },
+      "particle_effects": {
+        "0.2": {
+          "effect": "spark_burst",
+          "locator": ""
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.elevator_cabin",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3.4,
+        "visible_bounds_height": 3.6,
+        "visible_bounds_offset": [
+          0,
+          1.8,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "deck",
+          "parent": "root",
+          "pivot": [
+            0,
+            2,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -22,
+                0,
+                -22
+              ],
+              "size": [
+                44,
+                4,
+                44
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -23,
+                3,
+                -23
+              ],
+              "size": [
+                46,
+                3,
+                3
+              ],
+              "uv": [
+                0,
+                18
+              ]
+            },
+            {
+              "origin": [
+                -23,
+                3,
+                20
+              ],
+              "size": [
+                46,
+                3,
+                3
+              ],
+              "uv": [
+                0,
+                18
+              ]
+            },
+            {
+              "origin": [
+                -23,
+                4,
+                -23
+              ],
+              "size": [
+                4,
+                38,
+                4
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            },
+            {
+              "origin": [
+                19,
+                4,
+                -23
+              ],
+              "size": [
+                4,
+                38,
+                4
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            },
+            {
+              "origin": [
+                -23,
+                4,
+                19
+              ],
+              "size": [
+                4,
+                38,
+                4
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            },
+            {
+              "origin": [
+                19,
+                4,
+                19
+              ],
+              "size": [
+                4,
+                38,
+                4
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            },
+            {
+              "origin": [
+                -22,
+                40,
+                -22
+              ],
+              "size": [
+                44,
+                3,
+                4
+              ],
+              "uv": [
+                28,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -22,
+                40,
+                18
+              ],
+              "size": [
+                44,
+                3,
+                4
+              ],
+              "uv": [
+                28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "piston_l",
+          "parent": "deck",
+          "pivot": [
+            22,
+            20,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                21,
+                10,
+                -4
+              ],
+              "size": [
+                4,
+                20,
+                8
+              ],
+              "uv": [
+                28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "piston_r",
+          "parent": "deck",
+          "pivot": [
+            -22,
+            20,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -25,
+                10,
+                -4
+              ],
+              "size": [
+                4,
+                20,
+                8
+              ],
+              "uv": [
+                28,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

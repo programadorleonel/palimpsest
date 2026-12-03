@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "palimpsest:block/modular_pipe_elbow"
+    },
+    "facing=east": {
+      "model": "palimpsest:block/modular_pipe_elbow",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "palimpsest:block/modular_pipe_elbow",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "palimpsest:block/modular_pipe_elbow",
+      "y": 270
+    }
+  }
+}

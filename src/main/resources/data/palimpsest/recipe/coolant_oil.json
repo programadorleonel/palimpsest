@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "palimpsest:brass_alloy"
+    },
+    {
+      "item": "palimpsest:structural_scrap"
+    }
+  ],
+  "result": {
+    "id": "palimpsest:coolant_oil",
+    "count": 2
+  }
+}

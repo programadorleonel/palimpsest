@@ -1,0 +1,58 @@
+{
+  "variants": {
+    "target_sector=0": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=1": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=2": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=3": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=4": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=5": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=6": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=7": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=8": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=9": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=10": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=11": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=12": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=13": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=14": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=15": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=16": {
+      "model": "palimpsest:block/sector_beacon"
+    },
+    "target_sector=17": {
+      "model": "palimpsest:block/sector_beacon"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "CDC",
+    "DQD",
+    "SSS"
+  ],
+  "key": {
+    "C": {
+      "item": "palimpsest:energy_cell"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:portable_safe_dome",
+    "count": 1
+  }
+}

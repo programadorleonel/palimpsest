@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " B ",
+    "SQS",
+    "BBB"
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    }
+  },
+  "result": {
+    "id": "palimpsest:sector_anchor",
+    "count": 1
+  }
+}

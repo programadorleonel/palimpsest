@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SCS",
+    "CEC",
+    "SCS"
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "C": {
+      "item": "palimpsest:data_conductor"
+    },
+    "E": {
+      "item": "palimpsest:energy_cell"
+    }
+  },
+  "result": {
+    "id": "palimpsest:zero_g_corridor_block",
+    "count": 4
+  }
+}

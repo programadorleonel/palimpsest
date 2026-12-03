@@ -1,0 +1,83 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.1,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 131586,
+    "fog_color": 197380,
+    "water_color": 1118496,
+    "water_fog_color": 394762,
+    "grass_color": 2894898,
+    "foliage_color": 2500138,
+    "ambient_sound": "palimpsest:ambient_abyssal"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "palimpsest:monolith_warden",
+        "weight": 86,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "palimpsest:safeguard_sniper",
+        "weight": 75,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "palimpsest:safeguard_goliath",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:colossus_builder_mk2",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [
+      {
+        "type": "palimpsest:memory_orb",
+        "weight": 34,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "palimpsest:builder",
+        "weight": 16,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:path_builder",
+        "weight": 16,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_survivor",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_merchant",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

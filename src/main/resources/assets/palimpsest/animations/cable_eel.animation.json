@@ -1,0 +1,309 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.cable_eel.idle": {
+      "animation_length": 1.2,
+      "bones": {
+        "head": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                -14,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                14,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                -14,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "seg1": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                22,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                -22,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                22,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "seg2": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                -28,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                28,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                -28,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "seg3": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                32,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                -32,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                32,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "tail_fin": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                -38,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                38,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                -38,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      },
+      "loop": true,
+      "particle_effects": {
+        "0.6": {
+          "effect": "spark_burst",
+          "locator": ""
+        }
+      }
+    },
+    "animation.cable_eel.walk": {
+      "animation_length": 1.2,
+      "bones": {
+        "head": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                -14,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                14,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                -14,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "seg1": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                22,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                -22,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                22,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "seg2": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                -28,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                28,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                -28,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "seg3": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                32,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                -32,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                32,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "tail_fin": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                -38,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.6": {
+              "vector": [
+                0,
+                38,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                -38,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      },
+      "loop": true,
+      "particle_effects": {
+        "0.6": {
+          "effect": "spark_burst",
+          "locator": ""
+        }
+      }
+    }
+  }
+}

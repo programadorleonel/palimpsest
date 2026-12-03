@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "charged=true": {
+      "model": "palimpsest:block/boss_altar"
+    },
+    "charged=false": {
+      "model": "palimpsest:block/boss_altar"
+    }
+  }
+}

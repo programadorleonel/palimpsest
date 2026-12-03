@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "palimpsest:data_conductor"
+    },
+    {
+      "item": "palimpsest:data_conductor"
+    },
+    {
+      "item": "palimpsest:energy_cell"
+    },
+    {
+      "item": "palimpsest:structural_scrap"
+    }
+  ],
+  "result": {
+    "id": "palimpsest:signal_locator",
+    "count": 1
+  }
+}

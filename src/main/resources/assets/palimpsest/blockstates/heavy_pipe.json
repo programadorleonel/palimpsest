@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "palimpsest:block/heavy_pipe",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "palimpsest:block/heavy_pipe"
+    },
+    "axis=z": {
+      "model": "palimpsest:block/heavy_pipe",
+      "x": 90
+    }
+  }
+}

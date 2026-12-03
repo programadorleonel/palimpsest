@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "palimpsest:block/victorian_brick_slab"
+    },
+    "type=double": {
+      "model": "palimpsest:block/soot_brick"
+    },
+    "type=top": {
+      "model": "palimpsest:block/victorian_brick_slab_top"
+    }
+  }
+}

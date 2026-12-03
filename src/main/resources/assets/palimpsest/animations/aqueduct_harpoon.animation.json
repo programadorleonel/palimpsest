@@ -1,0 +1,562 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.aqueduct_harpoon.idle": {
+      "animation_length": 2.4,
+      "bones": {
+        "weapon_body": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                0.25,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "2.4": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "emitter_core": {
+          "scale": {
+            "0.0": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                1.08,
+                1.08,
+                1.05
+              ],
+              "easing": "easeInOutSine"
+            },
+            "2.4": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      },
+      "loop": true
+    },
+    "animation.aqueduct_harpoon.fire": {
+      "animation_length": 0.65,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.09": {
+              "vector": [
+                -18,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.58": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          },
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.09": {
+              "vector": [
+                0,
+                0.4,
+                2.8
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.58": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "emitter_core": {
+          "scale": {
+            "0.0": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.09": {
+              "vector": [
+                1.45,
+                1.45,
+                1.25
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.58": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "harpoon_spear": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.09": {
+              "vector": [
+                0,
+                0,
+                -10.5
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.58": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.06": {
+          "effect": "harpoon_fire"
+        }
+      },
+      "particle_effects": {
+        "0.06": {
+          "effect": "bubble_burst",
+          "locator": ""
+        }
+      }
+    },
+    "animation.aqueduct_harpoon.draw": {
+      "animation_length": 0.4,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                32,
+                -16,
+                12
+              ],
+              "easing": "easeOutCubic"
+            },
+            "0.22": {
+              "vector": [
+                -4,
+                2,
+                -2
+              ],
+              "easing": "easeOutBack"
+            },
+            "0.38": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          },
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                -5.0,
+                2.5
+              ],
+              "easing": "easeOutCubic"
+            },
+            "0.22": {
+              "vector": [
+                0,
+                0.4,
+                -0.4
+              ],
+              "easing": "easeOutBack"
+            },
+            "0.38": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "emitter_core": {
+          "scale": {
+            "0.0": {
+              "vector": [
+                0.7,
+                0.7,
+                0.7
+              ],
+              "easing": "easeOutSine"
+            },
+            "0.28": {
+              "vector": [
+                1.18,
+                1.18,
+                1.12
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.38": {
+              "vector": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.05": {
+          "effect": "mech_charge"
+        }
+      }
+    },
+    "animation.aqueduct_harpoon.reload": {
+      "animation_length": 1.1,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.25": {
+              "vector": [
+                -18,
+                22,
+                -28
+              ],
+              "easing": "easeInOutCubic"
+            },
+            "0.68": {
+              "vector": [
+                -22,
+                18,
+                -24
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.86": {
+              "vector": [
+                6,
+                -4,
+                4
+              ],
+              "easing": "easeOutBack"
+            },
+            "1.05": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          },
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.25": {
+              "vector": [
+                1.4,
+                -1.8,
+                1.2
+              ],
+              "easing": "easeInOutCubic"
+            },
+            "0.72": {
+              "vector": [
+                1.0,
+                -1.2,
+                0.8
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.05": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "emitter_core": {
+          "scale": {
+            "0.0": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.35": {
+              "vector": [
+                0.4,
+                0.4,
+                0.4
+              ],
+              "easing": "easeInQuad"
+            },
+            "0.75": {
+              "vector": [
+                1.35,
+                1.35,
+                1.2
+              ],
+              "easing": "easeOutExpo"
+            },
+            "1.05": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "harpoon_spear": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.3": {
+              "vector": [
+                -1.1,
+                0.4,
+                2.0
+              ],
+              "easing": "easeOutCubic"
+            },
+            "0.75": {
+              "vector": [
+                -1.1,
+                0.4,
+                2.0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.95": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.2": {
+          "effect": "gbe_charge"
+        },
+        "0.78": {
+          "effect": "scan_charge"
+        }
+      },
+      "particle_effects": {
+        "0.78": {
+          "effect": "spark_burst",
+          "locator": ""
+        }
+      }
+    },
+    "animation.aqueduct_harpoon.mode_switch": {
+      "animation_length": 0.55,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.16": {
+              "vector": [
+                10,
+                -12,
+                -16
+              ],
+              "easing": "easeOutCubic"
+            },
+            "0.36": {
+              "vector": [
+                -4,
+                6,
+                6
+              ],
+              "easing": "easeOutBack"
+            },
+            "0.52": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "emitter_core": {
+          "scale": {
+            "0.0": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.22": {
+              "vector": [
+                1.45,
+                1.45,
+                1.3
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.52": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "harpoon_spear": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.18": {
+              "vector": [
+                -1.6,
+                0.35,
+                -1.6
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.5": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutCubic"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.12": {
+          "effect": "gbe_charge"
+        }
+      },
+      "particle_effects": {
+        "0.2": {
+          "effect": "spark_burst",
+          "locator": ""
+        }
+      }
+    }
+  }
+}

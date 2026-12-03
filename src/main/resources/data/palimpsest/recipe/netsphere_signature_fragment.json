@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " D ",
+    "DCD",
+    " C "
+  ],
+  "key": {
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "C": {
+      "item": "palimpsest:energy_cell"
+    }
+  },
+  "result": {
+    "id": "palimpsest:netsphere_signature_fragment",
+    "count": 1
+  }
+}

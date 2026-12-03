@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "palimpsest:block/monolith_slate_slab"
+    },
+    "type=double": {
+      "model": "palimpsest:block/monolith_core_stone"
+    },
+    "type=top": {
+      "model": "palimpsest:block/monolith_slate_slab_top"
+    }
+  }
+}

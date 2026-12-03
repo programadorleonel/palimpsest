@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_megacity_fiber"
+    }
+  },
+  "result": {
+    "id": "palimpsest:megacity_cyber_helmet",
+    "count": 1
+  }
+}

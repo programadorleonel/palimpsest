@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SBS",
+    "SDS",
+    "SBS"
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    }
+  },
+  "result": {
+    "id": "palimpsest:blast_door",
+    "count": 2
+  }
+}

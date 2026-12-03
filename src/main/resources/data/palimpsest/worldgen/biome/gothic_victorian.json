@@ -1,0 +1,83 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.4,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 10787722,
+    "fog_color": 10392442,
+    "water_color": 2239022,
+    "water_fog_color": 1185560,
+    "grass_color": 6050628,
+    "foliage_color": 5392440,
+    "ambient_sound": "palimpsest:ambient_victorian"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "palimpsest:steam_automaton",
+        "weight": 99,
+        "minCount": 2,
+        "maxCount": 6
+      },
+      {
+        "type": "palimpsest:boiler_juggernaut",
+        "weight": 63,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "palimpsest:ruined_titan_automaton",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:colossus_builder_mk2",
+        "weight": 18,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [
+      {
+        "type": "palimpsest:worker_automaton",
+        "weight": 48,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "palimpsest:builder",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:path_builder",
+        "weight": 14,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_survivor",
+        "weight": 8,
+        "minCount": 1,
+        "maxCount": 1
+      },
+      {
+        "type": "palimpsest:sector_merchant",
+        "weight": 6,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "ambient": [],
+    "axolotls": [],
+    "underground_water_creature": [],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": []
+}

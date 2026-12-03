@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "palimpsest:holo_solid_bridge"
+    }
+  },
+  "result": {
+    "id": "palimpsest:holo_bridge_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " B ",
+    "DED",
+    " B "
+  ],
+  "key": {
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "E": {
+      "item": "palimpsest:energy_cell"
+    }
+  },
+  "result": {
+    "id": "palimpsest:sector_translocator",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "palimpsest:block/gravity_anchor_plate"
+  }
+}

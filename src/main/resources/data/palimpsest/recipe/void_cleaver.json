@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " MM",
+    "QMM",
+    "S  "
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_horizon_matter"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:void_cleaver",
+    "count": 1
+  }
+}

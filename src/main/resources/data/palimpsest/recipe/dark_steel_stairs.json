@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "palimpsest:dark_structural_steel"
+    }
+  },
+  "result": {
+    "id": "palimpsest:dark_steel_stairs",
+    "count": 4
+  }
+}

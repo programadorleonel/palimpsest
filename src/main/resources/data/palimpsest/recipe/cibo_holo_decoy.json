@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " C ",
+    "CEC",
+    " S "
+  ],
+  "key": {
+    "C": {
+      "item": "palimpsest:data_conductor"
+    },
+    "E": {
+      "item": "palimpsest:energy_cell"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:cibo_holo_decoy",
+    "count": 1
+  }
+}

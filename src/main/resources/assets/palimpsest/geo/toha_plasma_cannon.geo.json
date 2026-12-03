@@ -1,0 +1,180 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.toha_plasma_cannon",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 3.2,
+        "visible_bounds_height": 2.4,
+        "visible_bounds_offset": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "weapon_body",
+          "parent": "root",
+          "pivot": [
+            0,
+            6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.0,
+                0.0,
+                3.0
+              ],
+              "size": [
+                4.0,
+                5.5,
+                3.4
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            },
+            {
+              "origin": [
+                -3.4,
+                5.0,
+                -5.0
+              ],
+              "size": [
+                6.8,
+                6.2,
+                14.5
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "barrel_sleeve",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            8.2,
+            -10.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.8,
+                5.8,
+                -18.5
+              ],
+              "size": [
+                5.6,
+                4.8,
+                14.0
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "vent_left",
+          "parent": "weapon_body",
+          "pivot": [
+            -3.4,
+            8.2,
+            -2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4.8,
+                6.2,
+                -6.0
+              ],
+              "size": [
+                1.6,
+                4.0,
+                8.0
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "vent_right",
+          "parent": "weapon_body",
+          "pivot": [
+            3.4,
+            8.2,
+            -2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.2,
+                6.2,
+                -6.0
+              ],
+              "size": [
+                1.6,
+                4.0,
+                8.0
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "emitter_core",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            8.2,
+            -10.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.8,
+                6.8,
+                -17.5
+              ],
+              "size": [
+                3.6,
+                2.8,
+                13.5
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

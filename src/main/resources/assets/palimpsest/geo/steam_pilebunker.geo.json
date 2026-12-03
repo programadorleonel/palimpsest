@@ -1,0 +1,158 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.steam_pilebunker",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2.4,
+        "visible_bounds_height": 1.8,
+        "visible_bounds_offset": [
+          0,
+          0.9,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "weapon_body",
+          "parent": "root",
+          "pivot": [
+            0,
+            6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3.2,
+                3.5,
+                -5.0
+              ],
+              "size": [
+                6.4,
+                6.4,
+                14.0
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -4.0,
+                8.5,
+                -1.0
+              ],
+              "size": [
+                2.4,
+                4.5,
+                4.5
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            },
+            {
+              "origin": [
+                1.6,
+                8.5,
+                -1.0
+              ],
+              "size": [
+                2.4,
+                4.5,
+                4.5
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "piston_spike",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            6.8,
+            -7.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.8,
+                5.0,
+                -17.0
+              ],
+              "size": [
+                3.6,
+                3.6,
+                13.0
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            },
+            {
+              "origin": [
+                -1.1,
+                5.7,
+                -21.5
+              ],
+              "size": [
+                2.2,
+                2.2,
+                5.0
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "emitter_core",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            6.8,
+            2.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.2,
+                5.0,
+                -3.0
+              ],
+              "size": [
+                4.4,
+                3.6,
+                8.0
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

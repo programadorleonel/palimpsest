@@ -1,0 +1,452 @@
+{
+  "ambient_aquatic": {
+    "sounds": [
+      {
+        "name": "palimpsest:ambient_aquatic",
+        "stream": true
+      }
+    ]
+  },
+  "ambient_vertical": {
+    "sounds": [
+      {
+        "name": "palimpsest:ambient_vertical",
+        "stream": true
+      }
+    ]
+  },
+  "ambient_labyrinth": {
+    "sounds": [
+      {
+        "name": "palimpsest:ambient_labyrinth",
+        "stream": true
+      }
+    ]
+  },
+  "ambient_abyssal": {
+    "sounds": [
+      {
+        "name": "palimpsest:ambient_abyssal",
+        "stream": true
+      }
+    ]
+  },
+  "ambient_victorian": {
+    "sounds": [
+      {
+        "name": "palimpsest:ambient_victorian",
+        "stream": true
+      }
+    ]
+  },
+  "ambient_classical": {
+    "sounds": [
+      {
+        "name": "palimpsest:ambient_classical",
+        "stream": true
+      }
+    ]
+  },
+  "ambient_brutalist": {
+    "sounds": [
+      {
+        "name": "palimpsest:ambient_brutalist",
+        "stream": true
+      }
+    ]
+  },
+  "player_dry_step": {
+    "sounds": [
+      {
+        "name": "palimpsest:player_dry_step",
+        "stream": false
+      }
+    ]
+  },
+  "enemy_distant_step": {
+    "sounds": [
+      {
+        "name": "palimpsest:enemy_distant_step",
+        "stream": false
+      }
+    ]
+  },
+  "intimate_breath": {
+    "sounds": [
+      {
+        "name": "palimpsest:intimate_breath",
+        "stream": false
+      }
+    ]
+  },
+  "gbe_charge": {
+    "sounds": [
+      {
+        "name": "palimpsest:gbe_charge",
+        "stream": false
+      }
+    ]
+  },
+  "gbe_fire": {
+    "sounds": [
+      {
+        "name": "palimpsest:gbe_fire",
+        "stream": false,
+        "attenuation_distance": 144
+      }
+    ]
+  },
+  "railgun_fire": {
+    "sounds": [
+      {
+        "name": "palimpsest:railgun_fire",
+        "stream": false,
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "plasma_slash": {
+    "sounds": [
+      {
+        "name": "palimpsest:plasma_slash",
+        "stream": false
+      }
+    ]
+  },
+  "pilebunker_blast": {
+    "sounds": [
+      {
+        "name": "palimpsest:pilebunker_blast",
+        "stream": false
+      }
+    ]
+  },
+  "resonance_wave": {
+    "sounds": [
+      {
+        "name": "palimpsest:resonance_wave",
+        "stream": false
+      }
+    ]
+  },
+  "phase_dash": {
+    "sounds": [
+      {
+        "name": "palimpsest:phase_dash",
+        "stream": false
+      }
+    ]
+  },
+  "translocator_warp": {
+    "sounds": [
+      {
+        "name": "palimpsest:translocator_warp",
+        "stream": false
+      }
+    ]
+  },
+  "hologram_hum": {
+    "sounds": [
+      {
+        "name": "palimpsest:hologram_hum",
+        "stream": false
+      }
+    ]
+  },
+  "grapple_fire": {
+    "sounds": [
+      {
+        "name": "palimpsest:grapple_fire",
+        "stream": false
+      }
+    ]
+  },
+  "harpoon_fire": {
+    "sounds": [
+      {
+        "name": "palimpsest:harpoon_fire",
+        "stream": false
+      }
+    ]
+  },
+  "shield_block": {
+    "sounds": [
+      {
+        "name": "palimpsest:shield_block",
+        "stream": false
+      }
+    ]
+  },
+  "shard_rifle_fire": {
+    "sounds": [
+      {
+        "name": "palimpsest:shard_rifle_fire",
+        "stream": false
+      }
+    ]
+  },
+  "heal_inject": {
+    "sounds": [
+      {
+        "name": "palimpsest:heal_inject",
+        "stream": false
+      }
+    ]
+  },
+  "network_alert": {
+    "sounds": [
+      {
+        "name": "palimpsest:network_alert",
+        "stream": false
+      }
+    ]
+  },
+  "boss_phase": {
+    "sounds": [
+      {
+        "name": "palimpsest:boss_phase",
+        "stream": false,
+        "attenuation_distance": 112
+      }
+    ]
+  },
+  "builder_weld": {
+    "sounds": [
+      {
+        "name": "palimpsest:builder_weld",
+        "stream": false
+      }
+    ]
+  },
+  "intro_drone": {
+    "sounds": [
+      {
+        "name": "palimpsest:intro_drone",
+        "stream": true
+      }
+    ]
+  },
+  "ending_chime": {
+    "sounds": [
+      {
+        "name": "palimpsest:ending_chime",
+        "stream": false
+      }
+    ]
+  },
+  "soundscape_megastructure_drone": {
+    "sounds": [
+      {
+        "name": "palimpsest:soundscape_megastructure_drone",
+        "stream": true
+      }
+    ]
+  },
+  "soundscape_high_energy": {
+    "sounds": [
+      {
+        "name": "palimpsest:soundscape_high_energy",
+        "stream": true
+      }
+    ]
+  },
+  "soundscape_urban_ruins": {
+    "sounds": [
+      {
+        "name": "palimpsest:soundscape_urban_ruins",
+        "stream": true
+      }
+    ]
+  },
+  "soundscape_silicon": {
+    "sounds": [
+      {
+        "name": "palimpsest:soundscape_silicon",
+        "stream": true
+      }
+    ]
+  },
+  "soundscape_safe_zone": {
+    "sounds": [
+      {
+        "name": "palimpsest:soundscape_safe_zone",
+        "stream": true
+      }
+    ]
+  },
+  "threat_pulse_loop": {
+    "sounds": [
+      {
+        "name": "palimpsest:threat_pulse_loop",
+        "stream": true
+      }
+    ]
+  },
+  "distant_structure_groan": {
+    "sounds": [
+      {
+        "name": "palimpsest:distant_structure_groan",
+        "stream": false,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "distant_thunder_metal": {
+    "sounds": [
+      {
+        "name": "palimpsest:distant_thunder_metal",
+        "stream": false,
+        "attenuation_distance": 128
+      }
+    ]
+  },
+  "armor_heavy_step": {
+    "sounds": [
+      {
+        "name": "palimpsest:armor_heavy_step",
+        "stream": false,
+        "attenuation_distance": 18
+      }
+    ]
+  },
+  "armor_light_step": {
+    "sounds": [
+      {
+        "name": "palimpsest:armor_light_step",
+        "stream": false,
+        "attenuation_distance": 14
+      }
+    ]
+  },
+  "weapon_equip_click": {
+    "sounds": [
+      {
+        "name": "palimpsest:weapon_equip_click",
+        "stream": false,
+        "attenuation_distance": 16
+      }
+    ]
+  },
+  "gbe_charge_loop": {
+    "sounds": [
+      {
+        "name": "palimpsest:gbe_charge_loop",
+        "stream": false,
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "gbe_cooldown_vent": {
+    "sounds": [
+      {
+        "name": "palimpsest:gbe_cooldown_vent",
+        "stream": false,
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "door_hydraulic_unlock": {
+    "sounds": [
+      {
+        "name": "palimpsest:door_hydraulic_unlock",
+        "stream": false,
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "door_heavy_slide": {
+    "sounds": [
+      {
+        "name": "palimpsest:door_heavy_slide",
+        "stream": false,
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "door_impact_seal": {
+    "sounds": [
+      {
+        "name": "palimpsest:door_impact_seal",
+        "stream": false,
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "colossus_seismic_step": {
+    "sounds": [
+      {
+        "name": "palimpsest:colossus_seismic_step",
+        "stream": false,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "colossus_sonar_ping": {
+    "sounds": [
+      {
+        "name": "palimpsest:colossus_sonar_ping",
+        "stream": false,
+        "attenuation_distance": 96
+      }
+    ]
+  },
+  "safeguard_teleport": {
+    "sounds": [
+      {
+        "name": "palimpsest:safeguard_teleport",
+        "stream": false,
+        "attenuation_distance": 64
+      }
+    ]
+  },
+  "safeguard_scanner": {
+    "sounds": [
+      {
+        "name": "palimpsest:safeguard_scanner",
+        "stream": false,
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "safeguard_vocal": {
+    "sounds": [
+      {
+        "name": "palimpsest:safeguard_vocal",
+        "stream": false,
+        "attenuation_distance": 48
+      }
+    ]
+  },
+  "ui_terminal_click": {
+    "sounds": [
+      {
+        "name": "palimpsest:ui_terminal_click",
+        "stream": false
+      }
+    ]
+  },
+  "ui_data_confirm": {
+    "sounds": [
+      {
+        "name": "palimpsest:ui_data_confirm",
+        "stream": false
+      }
+    ]
+  },
+  "ui_hologram_static": {
+    "sounds": [
+      {
+        "name": "palimpsest:ui_hologram_static",
+        "stream": false
+      }
+    ]
+  },
+  "audio_log_transmission": {
+    "sounds": [
+      {
+        "name": "palimpsest:audio_log_transmission",
+        "stream": false
+      }
+    ]
+  }
+}

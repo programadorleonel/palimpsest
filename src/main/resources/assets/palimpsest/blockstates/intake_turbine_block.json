@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "palimpsest:block/intake_turbine_block"
+    }
+  }
+}

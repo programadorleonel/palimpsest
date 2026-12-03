@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M",
+    "S S"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_safeguard_frame"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:safeguard_lv9_leggings",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  M",
+    " DC",
+    "S  "
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_fisher_mesh"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "C": {
+      "item": "palimpsest:energy_cell"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:electro_fisher_spear",
+    "count": 1
+  }
+}

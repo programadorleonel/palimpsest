@@ -1,0 +1,174 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.grappling_hook",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2.0,
+        "visible_bounds_height": 1.8,
+        "visible_bounds_offset": [
+          0,
+          0.9,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "weapon_body",
+          "parent": "root",
+          "pivot": [
+            0,
+            6,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.8,
+                0,
+                1.5
+              ],
+              "size": [
+                3.6,
+                5.8,
+                3.2
+              ],
+              "uv": [
+                0,
+                22
+              ]
+            },
+            {
+              "origin": [
+                -2.4,
+                5.2,
+                -6.5
+              ],
+              "size": [
+                4.8,
+                4.4,
+                11.5
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -3.0,
+                6.2,
+                -1.5
+              ],
+              "size": [
+                6.0,
+                3.0,
+                3.0
+              ],
+              "uv": [
+                0,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "hook_head",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            7.4,
+            -7.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.2,
+                6.2,
+                -13.5
+              ],
+              "size": [
+                2.4,
+                2.4,
+                6.5
+              ],
+              "uv": [
+                22,
+                18
+              ]
+            },
+            {
+              "origin": [
+                -4.2,
+                7.0,
+                -12.5
+              ],
+              "size": [
+                8.4,
+                1.2,
+                2.4
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -0.6,
+                3.2,
+                -12.5
+              ],
+              "size": [
+                1.2,
+                8.4,
+                2.4
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "emitter_core",
+          "parent": "weapon_body",
+          "pivot": [
+            0,
+            7.4,
+            -4.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.2,
+                6.4,
+                -7.5
+              ],
+              "size": [
+                2.4,
+                2.0,
+                5.0
+              ],
+              "uv": [
+                42,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

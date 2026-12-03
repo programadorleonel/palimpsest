@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "palimpsest:classical_marble"
+    }
+  },
+  "result": {
+    "id": "palimpsest:classical_marble_slab",
+    "count": 6
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " M ",
+    "MQM",
+    " C "
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:med_injector"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    },
+    "C": {
+      "item": "palimpsest:data_conductor"
+    }
+  },
+  "result": {
+    "id": "palimpsest:killy_regen_implant",
+    "count": 1
+  }
+}

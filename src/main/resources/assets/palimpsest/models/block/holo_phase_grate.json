@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "palimpsest:block/holo_phase_grate"
+  },
+  "render_type": "minecraft:cutout"
+}

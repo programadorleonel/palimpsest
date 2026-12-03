@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "downloaded=false,facing=north": {
+      "model": "palimpsest:block/lore_data_terminal"
+    },
+    "downloaded=true,facing=north": {
+      "model": "palimpsest:block/lore_data_terminal_used"
+    },
+    "downloaded=false,facing=east": {
+      "model": "palimpsest:block/lore_data_terminal",
+      "y": 90
+    },
+    "downloaded=true,facing=east": {
+      "model": "palimpsest:block/lore_data_terminal_used",
+      "y": 90
+    },
+    "downloaded=false,facing=south": {
+      "model": "palimpsest:block/lore_data_terminal",
+      "y": 180
+    },
+    "downloaded=true,facing=south": {
+      "model": "palimpsest:block/lore_data_terminal_used",
+      "y": 180
+    },
+    "downloaded=false,facing=west": {
+      "model": "palimpsest:block/lore_data_terminal",
+      "y": 270
+    },
+    "downloaded=true,facing=west": {
+      "model": "palimpsest:block/lore_data_terminal_used",
+      "y": 270
+    }
+  }
+}

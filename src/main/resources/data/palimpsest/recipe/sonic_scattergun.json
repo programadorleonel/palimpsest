@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MM ",
+    "MDC",
+    " SS"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_megacity_fiber"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "C": {
+      "item": "palimpsest:energy_cell"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:sonic_scattergun",
+    "count": 1
+  }
+}

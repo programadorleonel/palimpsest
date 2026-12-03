@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "palimpsest:biosynth_meat"
+    },
+    {
+      "item": "palimpsest:edible_biolum_mushroom"
+    },
+    {
+      "item": "palimpsest:purified_algae"
+    }
+  ],
+  "result": {
+    "id": "palimpsest:synthetic_stew",
+    "count": 2
+  }
+}

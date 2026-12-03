@@ -1,0 +1,21 @@
+profile.HIGH=High (Max Realism + FXAA)
+profile.BALANCED=Balanced (Recommended RTX 3050)
+profile.PERFORMANCE=Performance (High Render Distance / DH)
+
+screen.LIGHTING=Megastructure Lighting
+screen.PBR=LabPBR Relief, Specular & Shadows
+screen.POST=Anti-Aliasing (FXAA) & Bloom
+
+option.AMBIENT_BOOST=Base Ambient Visibility
+option.BLOCKLIGHT_INTENSITY=Conduit & Floodlight Intensity
+option.HANDLIGHT_STRENGTH=Dynamic Handheld Light
+option.SECTOR_DEPTH_HAZE=Distant Architectural Depth
+option.NORMAL_STRENGTH=Smooth LabPBR Relief
+option.SPECULAR_STRENGTH=Metallic Specular & IBL
+option.SSAO_SAMPLES=Contact Shadows Quality (SSAO)
+option.SSAO_STRENGTH=Contact Shadow Strength
+option.HOLO_SCANLINES=Hologram Fresnel & Scanlines
+option.FXAA_ENABLED=FXAA 3.11 Anti-Aliasing
+option.BLOOM_STRENGTH=HDR Emissive Bloom
+option.EXPOSURE=ACES Filmic Exposure
+option.CONTRAST_CURVE=Brutalist Contrast

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_holo_prism"
+    }
+  },
+  "result": {
+    "id": "palimpsest:holo_phase_helmet",
+    "count": 1
+  }
+}

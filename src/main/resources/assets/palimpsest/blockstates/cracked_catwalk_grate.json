@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "stressed=false": {
+      "model": "palimpsest:block/cracked_catwalk_grate"
+    },
+    "stressed=true": {
+      "model": "palimpsest:block/cracked_catwalk_grate",
+      "y": 90
+    }
+  }
+}

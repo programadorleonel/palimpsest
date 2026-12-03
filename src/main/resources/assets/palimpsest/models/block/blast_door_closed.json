@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "steel": "palimpsest:block/dark_structural_steel",
+    "frame": "palimpsest:block/bolted_steel_plate",
+    "lock": "palimpsest:block/red_alert_strobe",
+    "particle": "palimpsest:block/dark_structural_steel"
+  },
+  "elements": [
+    {
+      "from": [0, 0, 5.2],
+      "to": [7.7, 15, 10.8],
+      "faces": {
+        "north": {"texture": "#steel"}, "south": {"texture": "#steel"},
+        "west": {"texture": "#frame"}, "east": {"texture": "#lock"},
+        "up": {"texture": "#frame"}, "down": {"texture": "#frame"}
+      }
+    },
+    {
+      "from": [8.3, 0, 5.2],
+      "to": [16, 15, 10.8],
+      "faces": {
+        "north": {"texture": "#steel"}, "south": {"texture": "#steel"},
+        "west": {"texture": "#lock"}, "east": {"texture": "#frame"},
+        "up": {"texture": "#frame"}, "down": {"texture": "#frame"}
+      }
+    },
+    {
+      "from": [7.5, 1.5, 4.9],
+      "to": [8.5, 14.5, 11.1],
+      "faces": {
+        "north": {"texture": "#lock"}, "south": {"texture": "#lock"},
+        "west": {"texture": "#lock"}, "east": {"texture": "#lock"},
+        "up": {"texture": "#frame"}, "down": {"texture": "#frame"}
+      }
+    },
+    {
+      "from": [0, 14.5, 4.5],
+      "to": [16, 16, 11.5],
+      "faces": {
+        "north": {"texture": "#frame"}, "south": {"texture": "#frame"},
+        "west": {"texture": "#frame"}, "east": {"texture": "#frame"},
+        "up": {"texture": "#frame"}, "down": {"texture": "#frame"}
+      }
+    }
+  ]
+}

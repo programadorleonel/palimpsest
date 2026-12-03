@@ -1,0 +1,418 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.kinetic_revolver.idle": {
+      "animation_length": 2.4,
+      "loop": true,
+      "bones": {
+        "weapon_body": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                0,
+                0.2,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "2.4": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "emitter_core": {
+          "scale": {
+            "0.0": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.2": {
+              "vector": [
+                1.08,
+                1.08,
+                1.04
+              ],
+              "easing": "easeInOutSine"
+            },
+            "2.4": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      }
+    },
+    "animation.kinetic_revolver.draw": {
+      "animation_length": 0.44,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -360,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.42": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.12": {
+          "effect": "mech_charge"
+        }
+      }
+    },
+    "animation.kinetic_revolver.fire": {
+      "animation_length": 0.48,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.06": {
+              "vector": [
+                -34,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.45": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutBack"
+            }
+          },
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.06": {
+              "vector": [
+                0,
+                1.2,
+                2.4
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.45": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "hammer_pin": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                -35,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.05": {
+              "vector": [
+                25,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.35": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "cylinder_drum": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.18": {
+              "vector": [
+                0,
+                0,
+                60
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.46": {
+              "vector": [
+                0,
+                0,
+                60
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        },
+        "emitter_core": {
+          "scale": {
+            "0.0": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.06": {
+              "vector": [
+                1.6,
+                1.6,
+                1.2
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.45": {
+              "vector": [
+                1,
+                1,
+                1
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.04": {
+          "effect": "rail_zap"
+        }
+      },
+      "particle_effects": {
+        "0.05": {
+          "effect": "spark_burst",
+          "locator": ""
+        }
+      }
+    },
+    "animation.kinetic_revolver.reload": {
+      "animation_length": 1.05,
+      "bones": {
+        "weapon_body": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.22": {
+              "vector": [
+                -18,
+                22,
+                -38
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.78": {
+              "vector": [
+                -18,
+                22,
+                -38
+              ],
+              "easing": "easeInOutSine"
+            },
+            "1.02": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutBack"
+            }
+          }
+        },
+        "cylinder_drum": {
+          "position": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.28": {
+              "vector": [
+                -3.2,
+                -0.8,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.76": {
+              "vector": [
+                -3.2,
+                -0.8,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.94": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            }
+          },
+          "rotation": {
+            "0.3": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "linear"
+            },
+            "0.76": {
+              "vector": [
+                0,
+                0,
+                360
+              ],
+              "easing": "easeOutCubic"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.25": {
+          "effect": "gbe_charge"
+        },
+        "0.88": {
+          "effect": "scan_charge"
+        }
+      }
+    },
+    "animation.kinetic_revolver.mode_switch": {
+      "animation_length": 0.5,
+      "bones": {
+        "cylinder_drum": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.48": {
+              "vector": [
+                0,
+                0,
+                360
+              ],
+              "easing": "easeOutExpo"
+            }
+          }
+        },
+        "hammer_pin": {
+          "rotation": {
+            "0.0": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            },
+            "0.2": {
+              "vector": [
+                -45,
+                0,
+                0
+              ],
+              "easing": "easeOutExpo"
+            },
+            "0.48": {
+              "vector": [
+                0,
+                0,
+                0
+              ],
+              "easing": "easeInOutSine"
+            }
+          }
+        }
+      },
+      "sound_effects": {
+        "0.08": {
+          "effect": "gbe_charge"
+        }
+      },
+      "particle_effects": {
+        "0.22": {
+          "effect": "spark_burst",
+          "locator": ""
+        }
+      }
+    }
+  }
+}

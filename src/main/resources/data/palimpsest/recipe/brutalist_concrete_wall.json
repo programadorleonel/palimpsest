@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "palimpsest:industrial_concrete"
+    }
+  },
+  "result": {
+    "id": "palimpsest:brutalist_concrete_wall",
+    "count": 6
+  }
+}

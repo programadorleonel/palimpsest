@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "palimpsest:block/holo_bridge_slab"
+    },
+    "type=double": {
+      "model": "palimpsest:block/holo_solid_bridge"
+    },
+    "type=top": {
+      "model": "palimpsest:block/holo_bridge_slab_top"
+    }
+  }
+}

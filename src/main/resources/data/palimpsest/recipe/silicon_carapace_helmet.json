@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "MMM",
+    "M M"
+  ],
+  "key": {
+    "M": {
+      "item": "palimpsest:mat_silicon_chitin"
+    }
+  },
+  "result": {
+    "id": "palimpsest:silicon_carapace_helmet",
+    "count": 1
+  }
+}
