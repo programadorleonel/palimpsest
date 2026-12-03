@@ -35,5 +35,16 @@ public final class ModBlockEntities {
             BLOCK_ENTITIES.register("hologram_altar", () ->
                     BlockEntityType.Builder.of(HologramAltarBlockEntity::new, Architectural3DBlocks.HOLOGRAM_SHRINE_ALTAR.get()).build(null));
 
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PalimpsestStorageBlockEntity>> PALIMPSEST_STORAGE =
+            BLOCK_ENTITIES.register("palimpsest_storage", () ->
+                    BlockEntityType.Builder.of(
+                            PalimpsestStorageBlockEntity::new,
+                            ModBlocks.SCRAP_SUPPLY_CRATE.get(),
+                            ModBlocks.BRASS_LOCKBOX.get(),
+                            ModBlocks.STEEL_STORAGE_LOCKER.get(),
+                            ModBlocks.TOHA_CARGO_VAULT.get(),
+                            ModBlocks.QUANTUM_ARCHIVE_CHEST.get()
+                    ).build(null));
+
     private ModBlockEntities() {}
 }

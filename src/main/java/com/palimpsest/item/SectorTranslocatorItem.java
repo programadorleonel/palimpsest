@@ -120,6 +120,33 @@ public class SectorTranslocatorItem extends Item {
         return true;
     }
 
+    /** v1.3.0 Warps player cleanly to one of their own Player-Built Portable Safe Zone Bases! */
+    public static boolean teleportPlayerToCustomSafeZone(ServerPlayer player, BlockPos basePos, String baseName) {
+        ServerLevel level = player.serverLevel();
+        PalimpsestProgressData data = player.getData(ModAttachments.PROGRESS);
+        if (data.teleportJamTicks() > 0 && !player.getAbilities().instabuild) {
+            player.displayClientMessage(Component.literal("[ERRO QUÂNTICO] Teletransporte bloqueado por interferência de Chefe!").withStyle(ChatFormatting.RED), true);
+            return false;
+        }
+        int clampedY = Mth.clamp(basePos.getY() + 1, com.palimpsest.worldgen.PalimpsestChunkGenerator.MIN_Y + 8,
+                com.palimpsest.worldgen.PalimpsestChunkGenerator.MAX_Y - 8);
+        BlockPos dest = new BlockPos(basePos.getX(), clampedY, basePos.getZ());
+
+        VerticalStratumEngine.alignToEpochAndY(level, 0L, clampedY);
+        VerticalStratumEngine.ensureImmediateArrivalBands(level, dest);
+
+        level.sendParticles(ParticleTypes.REVERSE_PORTAL, player.getX(), player.getY() + 1.0, player.getZ(), 28, 0.5, 0.9, 0.5, 0.12);
+        player.teleportTo(level, dest.getX() + 0.5, dest.getY() + 0.25, dest.getZ() + 0.5, player.getYRot(), player.getXRot());
+        player.fallDistance = 0.0F;
+        player.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 40, 0, false, false));
+
+        level.playSound(null, dest, ModSounds.TRANSLOCATOR_WARP.get(), SoundSource.PLAYERS, 1.2F, 1.2F);
+        level.sendParticles(ParticleTypes.END_ROD, dest.getX() + 0.5, dest.getY() + 1.0, dest.getZ() + 0.5, 32, 0.6, 0.9, 0.6, 0.08);
+        PacketDistributor.sendToPlayer(player, new SectorBannerPayload("◈ BASE PESSOAL // " + baseName.toUpperCase(),
+                "X=" + basePos.getX() + " Y=" + basePos.getY() + " Z=" + basePos.getZ() + " // ZONA SEGURA ATIVA", 0));
+        return true;
+    }
+
     public static boolean teleportPlayerToSectorAtY(ServerPlayer player, PalimpsestNoise.SectorType target, int targetY, boolean skipOrigin) {
         ServerLevel level = player.serverLevel();
         PalimpsestProgressData data = player.getData(ModAttachments.PROGRESS);

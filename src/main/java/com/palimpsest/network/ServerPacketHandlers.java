@@ -47,16 +47,30 @@ public final class ServerPacketHandlers {
         } else if (action == 1) {
             PalimpsestQuests.QuestDef def = PalimpsestQuests.byId(p.param());
             if (def.isSpawnStarter()) {
+                if (!canSafeZoneWarp(player)) {
+                    player.displayClientMessage(Component.literal("[TELEPORTE RESTRITO] Entre em uma Zona Segura (Farol) ou porte o Translocalizador Setorial!").withStyle(ChatFormatting.RED), true);
+                    return;
+                }
                 player.teleportTo(player.serverLevel(), 0.5, 64.2, 0.5, 180.0F, 0.0F);
                 player.fallDistance = 0.0F;
                 player.serverLevel().playSound(null, player.blockPosition(), ModSounds.TRANSLOCATOR_WARP.get(), SoundSource.PLAYERS, 1.0F, 1.1F);
             } else {
+                if (!hasTranslocator(player)) {
+                    player.displayClientMessage(Component.literal("[TRANSLOCALIZADOR NECESSÁRIO] Use o Farol de uma Zona Segura para viajar entre Zonas Seguras, ou obtenha o Translocalizador Setorial (Ato I→II / Bancada 3×3) para saltar direto a objetivos!").withStyle(ChatFormatting.RED), false);
+                    return;
+                }
                 boolean skipOrigin = (def.sector() == PalimpsestNoise.SectorType.BRUTALIST_INDUSTRIAL);
                 SectorTranslocatorItem.teleportPlayerToSectorAtY(player, def.sector(), def.targetY(), skipOrigin);
             }
             PalimpsestQuests.syncQuest(player);
         } else if (action == 2) {
-            // Boss Arena Warp from Visual Teleport GUI / Codex
+            // Boss Arena / Deep Floor Warp — REQUIRES Sector Translocator (earned in Act I->II or crafted)!
+            if (!hasTranslocator(player)) {
+                player.displayClientMessage(Component.literal(
+                        "[TRANSLOCALIZADOR NECESSÁRIO] Sem o Translocalizador Setorial você só pode viajar entre Zonas Seguras via Farol! Complete o Ato I ou fabrique o Translocalizador para saltar direto a Arenas e Andares Profundos.")
+                        .withStyle(ChatFormatting.RED), false);
+                return;
+            }
             int sectorId = p.param() & 0xFF;
             int floorIdx = (p.param() >> 8) & 0xFF;
             PalimpsestNoise.SectorType sec = PalimpsestNoise.SectorType.byId(sectorId);
@@ -115,11 +129,18 @@ public final class ServerPacketHandlers {
             // NPC Dialogue Contract / Quest Turn-In!
             handleNpcContract(player, p.param());
         } else if (action == 7) {
-            // Direct Warp to Per-Sector Thematic Safe Zone Outpost from SectorTeleportScreen!
+            // Direct Warp to Per-Sector Thematic Safe Zone Outpost (allowed from ANY Safe Zone Beacon OR with Translocator!)
+            if (!canSafeZoneWarp(player)) {
+                player.displayClientMessage(Component.literal(
+                        "[TELEPORTE DE ZONA SEGURA] Vá até o Farol de uma Zona Segura (ou sua Base Portátil) para teleportar, ou obtenha o Translocalizador Setorial no Ato II!")
+                        .withStyle(ChatFormatting.GOLD), false);
+                return;
+            }
             int sectorId = p.param() & 0xFF;
             int floorIdx = (p.param() >> 8) & 0xFF;
             PalimpsestNoise.SectorType sec = PalimpsestNoise.SectorType.byId(sectorId);
-            int targetY = (floorIdx > 0 && floorIdx < SectorTranslocatorItem.FLOOR_PRESETS.length)
+            // Without Translocator, Safe Zone Beacon locks to default Safe Zone altitude; with Translocator, custom floors are unlocked!
+            int targetY = (hasTranslocator(player) && floorIdx > 0 && floorIdx < SectorTranslocatorItem.FLOOR_PRESETS.length)
                     ? SectorTranslocatorItem.FLOOR_PRESETS[floorIdx]
                     : sec.defaultArrivalY;
             SectorTranslocatorItem.teleportPlayerToSectorSafeZone(player, sec, targetY);
@@ -137,10 +158,33 @@ public final class ServerPacketHandlers {
             // v1.1.1 Enclave Survivor Side-Missions & Sector Coordinate Maps!
             com.palimpsest.narrative.BlameCampaignEngine.handleEnclaveSideMission(player, p.param());
         } else if (action == 12) {
-            // v1.2.3 Open native 3x3 Industrial Crafting Menu with all 140 recipes auto-unlocked in Recipe Book!
+            // v1.2.3 Open native 3x3 Industrial Crafting Menu with all PALIMPSEST recipes auto-unlocked in Recipe Book!
             com.palimpsest.block.IndustrialFabricatorBlock.openForPlayer(
                     player, player.serverLevel(), player.blockPosition(), true);
+        } else if (action == 13) {
+            // v1.3.0 Teleport to Player's Custom Safe Zone Base (allowed from any Safe Zone OR with Translocator!)
+            if (!canSafeZoneWarp(player)) {
+                player.displayClientMessage(Component.literal(
+                        "[BASE SEGURA] Entre em uma Zona Segura (Farol) ou use o Translocalizador Setorial para retornar à sua Base!")
+                        .withStyle(ChatFormatting.GOLD), true);
+                return;
+            }
+            var zones = SafeZoneRegistry.getPlayerSafeZoneEntries();
+            int idx = p.param();
+            if (idx >= 0 && idx < zones.size()) {
+                var z = zones.get(idx);
+                SectorTranslocatorItem.teleportPlayerToCustomSafeZone(player, z.pos(), z.name());
+            }
         }
+    }
+
+    public static boolean hasTranslocator(ServerPlayer player) {
+        return player.getAbilities().instabuild || countItem(player, ModItems.SECTOR_TRANSLOCATOR.get()) > 0;
+    }
+
+    public static boolean canSafeZoneWarp(ServerPlayer player) {
+        return hasTranslocator(player)
+                || SafeZoneRegistry.isInsideAnySafeZone(player.serverLevel(), player.getX(), player.getY(), player.getZ());
     }
 
     private static void handleHologramMission(ServerPlayer player, int missionId) {

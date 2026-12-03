@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " T ",
+    "QJQ",
+    " T "
+  ],
+  "key": {
+    "T": {
+      "item": "palimpsest:mat_tectonic_slate"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    },
+    "J": {
+      "item": "palimpsest:plasma_jackhammer"
+    }
+  },
+  "result": {
+    "id": "palimpsest:sonic_breaker_drill",
+    "count": 1
+  }
+}

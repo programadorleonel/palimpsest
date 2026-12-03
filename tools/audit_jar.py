@@ -1,5 +1,5 @@
 ﻿#!/usr/bin/env python3
-"""Strict automated integrity auditor for build/libs/palimpsest-1.2.4.jar."""
+"""Strict automated integrity auditor for build/libs/palimpsest-1.3.0.jar."""
 
 import io
 import json
@@ -10,7 +10,7 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-JAR_PATH = ROOT / "build" / "libs" / "palimpsest-1.2.4.jar"
+JAR_PATH = ROOT / "build" / "libs" / "palimpsest-1.3.0.jar"
 
 errors = []
 stats = {}

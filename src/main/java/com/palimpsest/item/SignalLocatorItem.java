@@ -38,7 +38,8 @@ public class SignalLocatorItem extends Item {
             "PRÉDIO URBANO RARO",
             "POSTO / COFRE RARO (POI)",
             "ZONA SEGURA / ENCLAVE",
-            "ARENA DE CHEFE DO SETOR"
+            "ARENA DE CHEFE DO SETOR",
+            "SUA BASE / ZONA SEGURA PESSOAL"
     };
 
     public SignalLocatorItem(Properties properties) {
@@ -102,6 +103,18 @@ public class SignalLocatorItem extends Item {
     }
 
     private static BlockPos locateNearestTarget(BlockPos origin, int mode) {
+        if (mode == 4) {
+            BlockPos bestBase = null;
+            double bestD2 = Double.MAX_VALUE;
+            for (SafeZoneRegistry.PlayerSafeZone z : SafeZoneRegistry.getPlayerSafeZoneEntries()) {
+                double d2 = z.pos().distSqr(origin);
+                if (d2 < bestD2) {
+                    bestD2 = d2;
+                    bestBase = z.pos();
+                }
+            }
+            return bestBase;
+        }
         if (mode == 2 || mode == 3) {
             PalimpsestNoise.SectorSample sample = PalimpsestNoise.sampleSector(origin.getX(), origin.getZ());
             if (mode == 2) {

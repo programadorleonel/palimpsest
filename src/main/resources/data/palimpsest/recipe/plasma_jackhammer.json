@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " D ",
+    "DJD",
+    " C "
+  ],
+  "key": {
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "J": {
+      "item": "palimpsest:hydraulic_jackhammer"
+    },
+    "C": {
+      "item": "palimpsest:energy_cell"
+    }
+  },
+  "result": {
+    "id": "palimpsest:plasma_jackhammer",
+    "count": 1
+  }
+}

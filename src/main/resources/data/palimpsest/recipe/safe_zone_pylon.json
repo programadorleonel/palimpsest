@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " D ",
+    " S ",
+    "SBS"
+  ],
+  "key": {
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    }
+  },
+  "result": {
+    "id": "palimpsest:safe_zone_pylon",
+    "count": 4
+  }
+}

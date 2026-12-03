@@ -86,10 +86,22 @@ public final class SynthesizerCatalog {
                     ExpansionWeapons.GRAV_SNIPER, 1, ModItems.QUANTUM_CORE, 3, ModItems.DATA_CONDUCTOR, 6),
             new Blueprint(24, 2, 1, "Bancada de Fabricação 3×3", "Grade 3×3 industrial p/ forjar todas as 12 armaduras",
                     () -> ModBlocks.INDUSTRIAL_FABRICATOR.get().asItem(), 1, ModItems.STRUCTURAL_SCRAP, 4, ModItems.BRASS_ALLOY, 1),
-            new Blueprint(25, 2, 1, "Localizador de Sinal", "Rastreia Prédios Raros, POIs, Enclaves e Arenas",
+            new Blueprint(25, 2, 1, "Localizador de Sinal", "Rastreia Prédios Raros, POIs, Enclaves, Bases e Arenas",
                     ModItems.SIGNAL_LOCATOR, 1, ModItems.DATA_CONDUCTOR, 2, ModItems.ENERGY_CELL, 1),
-            new Blueprint(26, 2, 1, "Domo Seguro Portátil (Base)", "Cria sua própria Zona Segura (14m) em qualquer lugar",
-                    () -> ModBlocks.PORTABLE_SAFE_DOME.get().asItem(), 1, ModItems.QUANTUM_CORE, 2, ModItems.DATA_CONDUCTOR, 4)
+            new Blueprint(26, 2, 1, "Domo Seguro Portátil (Base)", "Cria Zona Segura demarcada em 3D (expansível até 28m)",
+                    () -> ModBlocks.PORTABLE_SAFE_DOME.get().asItem(), 1, ModItems.QUANTUM_CORE, 2, ModItems.DATA_CONDUCTOR, 4),
+            new Blueprint(27, 1, 1, "Britadeira Pneumática Mk-I", "Perfuração rápida 1×1 (ou 4× Sucata na Bancada 3×3!)",
+                    ModItems.SCRAP_JACKHAMMER, 1, ModItems.STRUCTURAL_SCRAP, 4, ModItems.BRASS_ALLOY, 1),
+            new Blueprint(28, 1, 2, "Perfuratriz de Plasma Mk-III", "[ATO II] Escavação 3×3 + pulso frontal de fratura",
+                    ModItems.PLASMA_JACKHAMMER, 1, ModItems.DATA_CONDUCTOR, 4, ModItems.ENERGY_CELL, 2),
+            new Blueprint(29, 1, 4, "Escavadora Gravitacional Mk-V", "[ATO IV] Escavação 5×5 + Imã + Bônus de Veios (+2)",
+                    ModItems.GRAVITON_EXCAVATOR, 1, ModItems.QUANTUM_CORE, 3, ModItems.DATA_CONDUCTOR, 6),
+            new Blueprint(30, 2, 2, "Translocalizador Setorial", "[ATO II/III] Essencial p/ Arenas e Domínio do Silício!",
+                    ModItems.SECTOR_TRANSLOCATOR, 1, ModItems.QUANTUM_CORE, 2, ModItems.DATA_CONDUCTOR, 4),
+            new Blueprint(31, 2, 1, "Mesa de Mapa Holográfico 3D", "Abre a projeção 3D de andares e suas Bases Seguras",
+                    () -> ModBlocks.HOLO_MAP_TABLE.get().asItem(), 1, ModItems.DATA_CONDUCTOR, 3, ModItems.BRASS_ALLOY, 2),
+            new Blueprint(32, 2, 3, "Câmara Quântica (54 Slots)", "[ATO III] Baú quântico 54 slots em 1 único bloco!",
+                    () -> ModBlocks.QUANTUM_ARCHIVE_CHEST.get().asItem(), 1, ModItems.QUANTUM_CORE, 2, ModItems.DATA_CONDUCTOR, 4)
     };
 
     private SynthesizerCatalog() {}

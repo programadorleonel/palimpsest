@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SES",
+    "AAA",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "E": {
+      "item": "palimpsest:energy_cell"
+    },
+    "A": {
+      "item": "palimpsest:purified_algae"
+    }
+  },
+  "result": {
+    "id": "palimpsest:hydroponic_planter",
+    "count": 1
+  }
+}

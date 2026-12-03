@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "palimpsest:block/quantum_archive_chest"
+    },
+    "facing=east": {
+      "model": "palimpsest:block/quantum_archive_chest",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "palimpsest:block/quantum_archive_chest",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "palimpsest:block/quantum_archive_chest",
+      "y": 270
+    }
+  }
+}

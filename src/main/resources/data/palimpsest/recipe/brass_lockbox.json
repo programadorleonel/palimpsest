@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    " B ",
+    "BCB",
+    " B "
+  ],
+  "key": {
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "C": {
+      "item": "palimpsest:scrap_supply_crate"
+    }
+  },
+  "result": {
+    "id": "palimpsest:brass_lockbox",
+    "count": 1
+  }
+}

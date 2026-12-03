@@ -88,7 +88,7 @@ public final class ClientPacketHandlers {
         if (p.flickerTicks() > ClientPalimpsestState.powerFlickerTicks) {
             ClientPalimpsestState.powerFlickerTicks = p.flickerTicks();
         }
-        com.palimpsest.worldgen.SafeZoneRegistry.setPlayerSafeZones(p.playerSafeZones());
+        com.palimpsest.worldgen.SafeZoneRegistry.setPlayerSafeZoneEntries(p.playerSafeZones());
     }
 
     public static void handleRagdoll(RagdollDeathPayload p) {

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "DDD",
+    "BEB",
+    "SSS"
+  ],
+  "key": {
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "E": {
+      "item": "palimpsest:energy_cell"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    }
+  },
+  "result": {
+    "id": "palimpsest:holo_map_table",
+    "count": 1
+  }
+}

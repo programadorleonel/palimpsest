@@ -103,10 +103,16 @@ public class SectorTeleportScreen extends PalimpsestScreenBase {
         int ySafe = yBoss - gap - warpBtnH;
         int yFloor = ySafe - gap - (warpBtnH - 1);
 
-        String floorTxt = "↕ " + SectorTranslocatorItem.FLOOR_LABELS[selectedFloorIdx];
+        boolean hasTrans = clientHasTranslocator();
+        String floorTxt = hasTrans ? ("↕ " + SectorTranslocatorItem.FLOOR_LABELS[selectedFloorIdx])
+                : "◈ MINHAS BASES (" + com.palimpsest.worldgen.SafeZoneRegistry.getPlayerSafeZoneEntries().size() + ")";
         this.addRenderableWidget(Button.builder(Component.literal(floorTxt), b -> {
-            selectedFloorIdx = (selectedFloorIdx + 1) % SectorTranslocatorItem.FLOOR_PRESETS.length;
-            rebuildWidgets();
+            if (hasTrans) {
+                selectedFloorIdx = (selectedFloorIdx + 1) % SectorTranslocatorItem.FLOOR_PRESETS.length;
+                rebuildWidgets();
+            } else {
+                Minecraft.getInstance().setScreen(new SectorCodexScreen(0));
+            }
         }).bounds(rx, yFloor, rw, warpBtnH - 1).build());
 
         this.addRenderableWidget(Button.builder(Component.literal("◈ TELEPORTAR P/ ZONA SEGURA"), b -> {
@@ -116,12 +122,24 @@ public class SectorTeleportScreen extends PalimpsestScreenBase {
             onClose();
         }).bounds(rx, ySafe, rw, warpBtnH).build());
 
-        this.addRenderableWidget(Button.builder(Component.literal("⚔ TELEPORTAR P/ ARENA CHEFE"), b -> {
+        Button bossBtn = Button.builder(Component.literal(hasTrans ? "⚔ TELEPORTAR P/ ARENA CHEFE" : "🔒 ARENA (Requer Translocalizador)"), b -> {
             com.palimpsest.client.audio.PalimpsestUiAudio.playConfirm();
             int packed = (selectedFloorIdx << 8) | (selectedSector & 0xFF);
             PacketDistributor.sendToServer(new QuestActionPayload(2, packed));
             onClose();
-        }).bounds(rx, yBoss, rw, warpBtnH).build());
+        }).bounds(rx, yBoss, rw, warpBtnH).build();
+        bossBtn.active = hasTrans;
+        this.addRenderableWidget(bossBtn);
+    }
+
+    private static boolean clientHasTranslocator() {
+        var p = Minecraft.getInstance().player;
+        if (p == null) return false;
+        if (p.getAbilities().instabuild) return true;
+        for (int i = 0; i < p.getInventory().getContainerSize(); i++) {
+            if (p.getInventory().getItem(i).is(com.palimpsest.item.ModItems.SECTOR_TRANSLOCATOR.get())) return true;
+        }
+        return false;
     }
 
     private static String compactSectorName(PalimpsestNoise.SectorType st, int maxChars) {

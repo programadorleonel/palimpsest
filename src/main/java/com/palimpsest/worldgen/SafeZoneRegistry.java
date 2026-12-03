@@ -3,12 +3,13 @@ package com.palimpsest.worldgen;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;
 
+import java.util.List;
+
 /**
- * Centralized Safe Zone Authority for PALIMPSEST:
+ * Centralized Safe Zone Authority for PALIMPSEST (v1.3.0):
  *  - Primary Origin Sanctuary Dome at (0, 64, 0), radius 24 (Epoch 0).
- *  - Thematic Sector Safe Zone Outpost in EVERY Voronoi Sector at (centerX + 52, sector.defaultArrivalY, centerZ), radius 17!
- * Used uniformly by worldgen, guaranteed spawn placement, MobSpawnEvent.PositionCheck blocking,
- * hostile entity repulsion, and client HUD indicators!
+ *  - Thematic Sector Safe Zone Outpost in EVERY Voronoi Sector at (centerX + 72, sector.defaultArrivalY, centerZ), radius 20.
+ *  - Player-Built Named & Upgradeable Portable Safe Zones (Radius 14m -> 20m -> 28m) with live 3D holographic perimeter demarcation!
  */
 public final class SafeZoneRegistry {
 
@@ -17,17 +18,23 @@ public final class SafeZoneRegistry {
     public static final int SECTOR_SAFE_RADIUS = 20;
     public static final int PORTABLE_SAFE_RADIUS = 14;
 
-    private static volatile java.util.List<BlockPos> PLAYER_SAFE_ZONES = java.util.List.of();
+    public record PlayerSafeZone(BlockPos pos, String name, int radius, boolean showPerimeter) {}
 
     public record SafeZoneInfo(BlockPos center, int radius, PalimpsestNoise.SectorType sector, boolean isOriginSpawn) {}
 
+    private static volatile List<PlayerSafeZone> PLAYER_SAFE_ZONE_ENTRIES = List.of();
+
     private SafeZoneRegistry() {}
 
-    public static void setPlayerSafeZones(java.util.List<BlockPos> zones) {
-        PLAYER_SAFE_ZONES = zones == null ? java.util.List.of() : java.util.List.copyOf(zones);
+    public static void setPlayerSafeZoneEntries(List<PlayerSafeZone> zones) {
+        PLAYER_SAFE_ZONE_ENTRIES = (zones == null) ? List.of() : List.copyOf(zones);
     }
 
-    /** Computes the Safe Zone center for any Voronoi Sector hub (non-origin sectors place it 52m East of Boss Arena!). */
+    public static List<PlayerSafeZone> getPlayerSafeZoneEntries() {
+        return PLAYER_SAFE_ZONE_ENTRIES;
+    }
+
+    /** Computes the Safe Zone center for any Voronoi Sector hub. */
     public static BlockPos safeZoneCenterForHub(int hubX, int hubZ, PalimpsestNoise.SectorType sector) {
         if (hubX == 0 && hubZ == 0) {
             return new BlockPos(0, PalimpsestChunkGenerator.SPAWN_Y, 0);
@@ -39,16 +46,16 @@ public final class SafeZoneRegistry {
     public static SafeZoneInfo findContainingSafeZone(Level level, double x, double y, double z, int extraMargin) {
         if (level == null || !PalimpsestBiomes.isInPalimpsest(level)) return null;
 
-        // 0. Player-Built Portable Safe Zone Domes (works at ANY epoch & ANY coordinate!)
-        double pR = PORTABLE_SAFE_RADIUS + extraMargin;
-        double pR2 = pR * pR;
-        for (BlockPos pz : PLAYER_SAFE_ZONES) {
+        // 0. Player-Built Portable Safe Zone Domes (works at ANY epoch & ANY coordinate, with per-base upgraded radius!)
+        for (PlayerSafeZone entry : PLAYER_SAFE_ZONE_ENTRIES) {
+            BlockPos pz = entry.pos();
+            double pR = entry.radius() + extraMargin;
             double dx = x - (pz.getX() + 0.5);
             double dy = y - (pz.getY() + 0.5);
             double dz = z - (pz.getZ() + 0.5);
-            if (dx * dx + dz * dz <= pR2 && Math.abs(dy) <= pR) {
-                return new SafeZoneInfo(pz, PORTABLE_SAFE_RADIUS,
-                        PalimpsestNoise.classifySector(pz.getX(), pz.getY(), pz.getZ()), false);
+            if (dx * dx + dz * dz <= pR * pR && Math.abs(dy) <= pR) {
+                return new SafeZoneInfo(pz, entry.radius(),
+                        PalimpsestNoise.classifySectorFast(pz.getX(), pz.getZ()), false);
             }
         }
 

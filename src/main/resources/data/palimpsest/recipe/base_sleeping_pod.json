@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SDS",
+    "SES",
+    "BBB"
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "E": {
+      "item": "palimpsest:energy_cell"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    }
+  },
+  "result": {
+    "id": "palimpsest:base_sleeping_pod",
+    "count": 1
+  }
+}

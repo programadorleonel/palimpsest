@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "palimpsest:block/reinforced_glass_pane"
+    },
+    "facing=east": {
+      "model": "palimpsest:block/reinforced_glass_pane",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "palimpsest:block/reinforced_glass_pane",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "palimpsest:block/reinforced_glass_pane",
+      "y": 270
+    }
+  }
+}

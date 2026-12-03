@@ -83,8 +83,8 @@ public class SynthesizerScreen extends PalimpsestScreenBase {
 
         List<SynthesizerCatalog.Blueprint> list = filtered();
         int lw = listW();
-        int stepY = Math.min(22, Math.max(16, (panelH - 56) / Math.max(1, list.size())));
-        int btnH = Math.max(14, stepY - 2);
+        int stepY = Math.min(22, Math.max(14, (panelH - 56) / Math.max(1, list.size())));
+        int btnH = Math.max(13, stepY - 1);
         for (int i = 0; i < list.size(); i++) {
             var entry = list.get(i);
             final int bpIdx = entry.index();

@@ -140,6 +140,15 @@ public final class PalimpsestHudOverlay {
             y += 32;
         }
 
+        if (held.getItem() instanceof com.palimpsest.item.PalimpsestJackhammerItem jh) {
+            int w = 216;
+            g.fill(x - 3, y - 3, x + w, y + 24, COL_BG);
+            g.fill(x - 3, y - 3, x - 1, y + 24, 0xFF5CE6FF);
+            g.drawString(mc.font, jh.getDrillTier().displayName.toUpperCase(), x + 4, y, COL_GOLD, true);
+            g.drawString(mc.font, "MODO: " + jh.getModeLabel(held) + " [Shift+Dir]", x + 4, y + 11, 0xFF5CE6FF, false);
+            y += 32;
+        }
+
         // Any Safe Zone (Origin Spawn OR Per-Sector Safe Zone Outpost!) HUD indicator!
         if (com.palimpsest.worldgen.SafeZoneRegistry.isInsideAnySafeZone(mc.level, player.getX(), player.getY(), player.getZ())) {
             g.drawCenteredString(mc.font, "◈ ZONA SEGURA HOLOGRÁFICA — PROTEÇÃO ATIVA ◈", sw / 2, 12, 0xFF5CE6FF);

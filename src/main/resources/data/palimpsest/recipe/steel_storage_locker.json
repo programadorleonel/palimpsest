@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "SDS",
+    "SLS",
+    "SDS"
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "L": {
+      "item": "palimpsest:brass_lockbox"
+    }
+  },
+  "result": {
+    "id": "palimpsest:steel_storage_locker",
+    "count": 1
+  }
+}

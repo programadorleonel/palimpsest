@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "palimpsest:block/steel_storage_locker"
+    },
+    "facing=east": {
+      "model": "palimpsest:block/steel_storage_locker",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "palimpsest:block/steel_storage_locker",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "palimpsest:block/steel_storage_locker",
+      "y": 270
+    }
+  }
+}

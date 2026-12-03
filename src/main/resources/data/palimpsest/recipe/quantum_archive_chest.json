@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "DQD",
+    "QVQ",
+    "DQD"
+  ],
+  "key": {
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "Q": {
+      "item": "palimpsest:quantum_core"
+    },
+    "V": {
+      "item": "palimpsest:toha_cargo_vault"
+    }
+  },
+  "result": {
+    "id": "palimpsest:quantum_archive_chest",
+    "count": 1
+  }
+}

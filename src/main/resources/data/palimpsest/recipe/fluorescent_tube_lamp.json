@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "SES",
+    "DDD"
+  ],
+  "key": {
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "E": {
+      "item": "palimpsest:energy_cell"
+    },
+    "D": {
+      "item": "palimpsest:data_conductor"
+    }
+  },
+  "result": {
+    "id": "palimpsest:fluorescent_tube_lamp",
+    "count": 6
+  }
+}

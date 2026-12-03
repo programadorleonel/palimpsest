@@ -9,8 +9,8 @@ Use the fields below to fill out your **Modrinth Project Creation** form directl
 - **Project Name:** `PALIMPSEST`
 - **URL Slug:** `palimpsest`
 - **Icon / Logo:** Upload `palimpsest_logo.png` (1024×1024 PNG in the project root)
-- **Short Summary (192 / 200 chars):**
-  > `Cyber-brutalist BLAME!-inspired total conversion: a vertically infinite 18-biome Megastructure with 3D noise worldgen, 31 3D weapons, 12 armor sets, 148 crafts, 12 bosses & power grid cycles.`
+- **Short Summary (196 / 200 chars):**
+  > `Cyber-brutalist BLAME! total conversion: infinite 18-biome Megastructure, 3D noise worldgen, 31 3D weapons, 12 armor sets, 5 tech drills, 5 tiered chests, 3D base map, 171 crafts & power cycles.`
 - **Mod Loaders:** `NeoForge`
 - **Minecraft Version:** `1.21.1` (NeoForge `21.1.148+`, Java `21`)
 - **Environment:** `Client and Server` (Required on both)

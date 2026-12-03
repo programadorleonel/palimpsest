@@ -64,8 +64,8 @@ public final class BlameCampaignEngine {
                     PalimpsestNoise.SectorType.MEGADECK_EXPANSE, 192
             ),
             new ActDef(
-                    3, "ATO III", "O DOMÍNIO DO SILÍCIO", "Infiltração Biomecânica e Mistério",
-                    "Infiltre setores corrompidos, decifre 3 registros da Agência Governamental ou Amostras de Silício nos Altares Holográficos e abata um Lorde de Silício (O Primeiro Erro, Leviathan do Duto ou Cartógrafo Impossível) em sua arena colossal.",
+                    3, "ATO III", "O DOMÍNIO DO SILÍCIO", "Infiltração Biomecânica & Translocação Quântica",
+                    "Portando o Translocalizador Setorial (essencial para romper o bloqueio de camada!), infiltre setores corrompidos, decifre 3 registros da Agência/Silício nos Altares Holográficos e abata um Lorde de Silício em sua arena colossal.",
                     "Zona Infectada (-704m) / Emaranhado de Tubulações (-320m) / Labirinto",
                     PalimpsestNoise.SectorType.CORRUPTED_INFECTION, -704
             ),
@@ -293,7 +293,7 @@ public final class BlameCampaignEngine {
                 giveOrDrop(player, new ItemStack(ModItems.ENERGY_CELL.get(), 3));
                 player.giveExperiencePoints(350);
                 announceActTransition(player, sl, 2,
-                        "Altar Holográfico estabilizado. Camada mapeada. A Salvaguarda registrou sua interferência — prossiga para o ATO II.");
+                        "Altar Holográfico estabilizado! Você recebeu o TRANSLOCALIZADOR SETORIAL — essencial para saltar além das Zonas Seguras, alcançar Arenas de Chefes e invadir o Domínio do Silício (ATO II/III).");
                 SafeguardAlertDirector.addAlert(player, 15, "Ativação de Altar Holográfico");
             }
             case 1 -> {
@@ -333,9 +333,15 @@ public final class BlameCampaignEngine {
                 }
             }
             case 2 -> {
-                // ACT III: Decrypt Silicon / Administration encrypted artifact (need 3)
+                // ACT III: Decrypt Silicon / Administration encrypted artifact (need 3) — REQUIRES Sector Translocator calibrated in inventory!
                 if (d.currentAct() < 3) {
                     player.displayClientMessage(Component.literal("[ARQUIVISTA] Autorização insuficiente. Obtenha o Núcleo Provisório no Ato II.").withStyle(ChatFormatting.RED), true);
+                    return;
+                }
+                if (!creative && ServerPacketHandlers.countItem(player, ModItems.SECTOR_TRANSLOCATOR.get()) < 1) {
+                    player.displayClientMessage(Component.literal(
+                            "[ARQUIVISTA // ATO III] TRANSLOCALIZADOR SETORIAL ESSENCIAL! Mantenha o Translocalizador no inventário (obtido no Ato I→II ou craftável na Bancada 3×3 / Sintetizador [K]) para calibrar a triangulação das camadas de Silício!")
+                            .withStyle(ChatFormatting.RED, ChatFormatting.BOLD), false);
                     return;
                 }
                 if (d.siliconDecrypted() >= 3) {

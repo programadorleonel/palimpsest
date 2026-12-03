@@ -37,9 +37,19 @@ public final class ModItems {
     public static final DeferredItem<SiliconShardRifleItem> SILICON_SHARD_RIFLE = ITEMS.register(
             "silicon_shard_rifle", () -> new SiliconShardRifleItem(new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)));
 
-    // Survival Tools & Exosuit 4-Piece Armor
+    // Survival Tools, 5-Tier Tech Jackhammers (v1.3.0) & Exosuit 4-Piece Armor
     public static final DeferredItem<PalimpsestMiscItems.PlasmaDrillItem> PLASMA_DRILL = ITEMS.register(
             "plasma_drill", () -> new PalimpsestMiscItems.PlasmaDrillItem(new Item.Properties().stacksTo(1).rarity(Rarity.RARE)));
+    public static final DeferredItem<PalimpsestJackhammerItem> SCRAP_JACKHAMMER = ITEMS.register(
+            "scrap_jackhammer", () -> new PalimpsestJackhammerItem(PalimpsestJackhammerItem.DrillTier.SCRAP_MK1, new Item.Properties().stacksTo(1)));
+    public static final DeferredItem<PalimpsestJackhammerItem> HYDRAULIC_JACKHAMMER = ITEMS.register(
+            "hydraulic_jackhammer", () -> new PalimpsestJackhammerItem(PalimpsestJackhammerItem.DrillTier.HYDRAULIC_MK2, new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
+    public static final DeferredItem<PalimpsestJackhammerItem> PLASMA_JACKHAMMER = ITEMS.register(
+            "plasma_jackhammer", () -> new PalimpsestJackhammerItem(PalimpsestJackhammerItem.DrillTier.PLASMA_MK3, new Item.Properties().stacksTo(1).rarity(Rarity.RARE)));
+    public static final DeferredItem<PalimpsestJackhammerItem> SONIC_BREAKER_DRILL = ITEMS.register(
+            "sonic_breaker_drill", () -> new PalimpsestJackhammerItem(PalimpsestJackhammerItem.DrillTier.SONIC_MK4, new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)));
+    public static final DeferredItem<PalimpsestJackhammerItem> GRAVITON_EXCAVATOR = ITEMS.register(
+            "graviton_excavator", () -> new PalimpsestJackhammerItem(PalimpsestJackhammerItem.DrillTier.GRAVITON_MK5, new Item.Properties().stacksTo(1).rarity(Rarity.EPIC)));
     public static final DeferredItem<PalimpsestMiscItems.TacticalFlashlightItem> TACTICAL_FLASHLIGHT = ITEMS.register(
             "tactical_flashlight", () -> new PalimpsestMiscItems.TacticalFlashlightItem(new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
 

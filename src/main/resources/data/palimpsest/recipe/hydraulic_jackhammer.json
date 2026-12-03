@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " B ",
+    "BJB",
+    " C "
+  ],
+  "key": {
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "J": {
+      "item": "palimpsest:scrap_jackhammer"
+    },
+    "C": {
+      "item": "palimpsest:energy_cell"
+    }
+  },
+  "result": {
+    "id": "palimpsest:hydraulic_jackhammer",
+    "count": 1
+  }
+}

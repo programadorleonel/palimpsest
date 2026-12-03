@@ -176,6 +176,64 @@ public final class ModBlocks {
             () -> new ResourceVeinBlock(ResourceVeinBlock.VeinKind.QUANTUM_CRYSTAL,
                     BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).strength(5.5F, 14.0F).lightLevel(s -> 12).requiresCorrectToolForDrops().sound(SoundType.AMETHYST)));
 
+    // v1.3.0 Varied Tiered Tech Storage Chests (5 distinct sizes, 3D shapes & capacities: 18 to 54 slots!)
+    public static final DeferredBlock<Block> SCRAP_SUPPLY_CRATE = register("scrap_supply_crate",
+            () -> new PalimpsestStorageBlock(PalimpsestStorageBlock.StorageTier.SCRAP_CRATE,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).strength(2.5F, 8.0F).noOcclusion().sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> BRASS_LOCKBOX = register("brass_lockbox",
+            () -> new PalimpsestStorageBlock(PalimpsestStorageBlock.StorageTier.BRASS_LOCKBOX,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.GOLD).strength(3.8F, 24.0F).noOcclusion().sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> STEEL_STORAGE_LOCKER = register("steel_storage_locker",
+            () -> new PalimpsestStorageBlock(PalimpsestStorageBlock.StorageTier.STEEL_LOCKER,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4.5F, 32.0F).noOcclusion().sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> TOHA_CARGO_VAULT = register("toha_cargo_vault",
+            () -> new PalimpsestStorageBlock(PalimpsestStorageBlock.StorageTier.TOHA_VAULT,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_GRAY).strength(6.0F, 120.0F).noOcclusion().lightLevel(s -> 5).sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> QUANTUM_ARCHIVE_CHEST = register("quantum_archive_chest",
+            () -> new PalimpsestStorageBlock(PalimpsestStorageBlock.StorageTier.QUANTUM_ARCHIVE,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_CYAN).strength(7.5F, 240.0F).noOcclusion().lightLevel(s -> 11).sound(PALIMPSEST_DRY_METAL)));
+
+    // v1.3.0 Base Building, Safe Zone Demarcation & Cyber-Brutalist Interior Decor (13 Blocks!)
+    public static final DeferredBlock<Block> SAFE_ZONE_PYLON = register("safe_zone_pylon",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.SAFE_ZONE_PYLON,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_CYAN).strength(3.0F, 12.0F).noOcclusion().lightLevel(s -> 13).sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> BASE_SLEEPING_POD = register("base_sleeping_pod",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.BASE_SLEEPING_POD,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.5F, 12.0F).noOcclusion().lightLevel(s -> 9).sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> HOLO_MAP_TABLE = register("holo_map_table",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.HOLO_MAP_TABLE,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_CYAN).strength(4.0F, 16.0F).noOcclusion().lightLevel(s -> 12).sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> FLUORESCENT_TUBE_LAMP = register("fluorescent_tube_lamp",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.FLUORESCENT_TUBE_LAMP,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.QUARTZ).strength(1.5F, 4.0F).noOcclusion().lightLevel(s -> 15).sound(SoundType.GLASS)));
+    public static final DeferredBlock<Block> AMBER_BEACON_LAMP = register("amber_beacon_lamp",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.AMBER_BEACON_LAMP,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.GOLD).strength(2.0F, 6.0F).noOcclusion().lightLevel(s -> 14).sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> REINFORCED_GLASS_PANE = register("reinforced_glass_pane",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.REINFORCED_GLASS_PANE,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.NONE).strength(4.0F, 24.0F).noOcclusion().isViewBlocking((s, l, p) -> false).sound(SoundType.GLASS)));
+    public static final DeferredBlock<Block> STEEL_WORK_DESK = register("steel_work_desk",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.STEEL_WORK_DESK,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F, 10.0F).noOcclusion().lightLevel(s -> 6).sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> INDUSTRIAL_CHAIR = register("industrial_chair",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.INDUSTRIAL_CHAIR,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(2.5F, 8.0F).noOcclusion().sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> ARMOR_DISPLAY_RACK = register("armor_display_rack",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.ARMOR_DISPLAY_RACK,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F, 10.0F).noOcclusion().lightLevel(s -> 7).sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> WEAPON_WALL_MOUNT = register("weapon_wall_mount",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.WEAPON_WALL_MOUNT,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(2.5F, 8.0F).noOcclusion().lightLevel(s -> 5).sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> HYDROPONIC_PLANTER = register("hydroponic_planter",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.HYDROPONIC_PLANTER,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GREEN).strength(3.0F, 8.0F).noOcclusion().lightLevel(s -> 10).sound(SoundType.GLASS)));
+    public static final DeferredBlock<Block> SERVER_MONITOR_CONSOLE = register("server_monitor_console",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.SERVER_MONITOR_CONSOLE,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_CYAN).strength(3.5F, 12.0F).noOcclusion().lightLevel(s -> 10).sound(PALIMPSEST_DRY_METAL)));
+    public static final DeferredBlock<Block> HAZARD_FLOOR_TILE = register("hazard_floor_tile",
+            () -> new BaseDecorBlock(BaseDecorBlock.DecorKind.HAZARD_FLOOR_TILE,
+                    BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW).strength(3.5F, 12.0F).sound(PALIMPSEST_DRY_STONE)));
+
     private ModBlocks() {}
 
     private static <T extends Block> DeferredBlock<T> register(String name, Supplier<T> supplier) {

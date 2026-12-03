@@ -45,7 +45,12 @@ public final class ModCreativeTabs {
                         ExpansionArmorsAndTools.ALL_MATERIALS.values().forEach(m -> out.accept(m.get()));
                         ExpansionArmorsAndTools.ALL_ARMOR_PIECES.values().forEach(a -> out.accept(a.get()));
 
-                        // Survival Tools & Exosuit 4-Piece Armor
+                        // Survival Tools, 5-Tier Evolutionary Jackhammers (v1.3.0) & Exosuit 4-Piece Armor
+                        out.accept(ModItems.SCRAP_JACKHAMMER.get());
+                        out.accept(ModItems.HYDRAULIC_JACKHAMMER.get());
+                        out.accept(ModItems.PLASMA_JACKHAMMER.get());
+                        out.accept(ModItems.SONIC_BREAKER_DRILL.get());
+                        out.accept(ModItems.GRAVITON_EXCAVATOR.get());
                         out.accept(ModItems.PLASMA_DRILL.get());
                         out.accept(ModItems.TACTICAL_FLASHLIGHT.get());
                         out.accept(ModItems.EXOSUIT_HELMET.get());

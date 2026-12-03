@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "DDD",
+    "SES",
+    "SBS"
+  ],
+  "key": {
+    "D": {
+      "item": "palimpsest:data_conductor"
+    },
+    "S": {
+      "item": "palimpsest:structural_scrap"
+    },
+    "E": {
+      "item": "palimpsest:energy_cell"
+    },
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    }
+  },
+  "result": {
+    "id": "palimpsest:server_monitor_console",
+    "count": 1
+  }
+}

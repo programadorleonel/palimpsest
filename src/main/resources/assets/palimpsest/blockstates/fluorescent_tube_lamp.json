@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "palimpsest:block/fluorescent_tube_lamp"
+    },
+    "facing=east": {
+      "model": "palimpsest:block/fluorescent_tube_lamp",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "palimpsest:block/fluorescent_tube_lamp",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "palimpsest:block/fluorescent_tube_lamp",
+      "y": 270
+    }
+  }
+}

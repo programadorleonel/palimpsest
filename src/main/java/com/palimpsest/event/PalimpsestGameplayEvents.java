@@ -89,7 +89,7 @@ public final class PalimpsestGameplayEvents {
             // Eliminate vanilla spawn scatter so players ALWAYS spawn strictly inside the Primary Safe Zone!
             sl.getGameRules().getRule(GameRules.RULE_SPAWN_RADIUS).set(0, sl.getServer());
             sl.setDefaultSpawnPos(new BlockPos(0, PalimpsestChunkGenerator.SPAWN_Y, 0), -90.0F);
-            SafeZoneRegistry.setPlayerSafeZones(PalimpsestWorldData.get(sl).getPlayerSafeZones());
+            SafeZoneRegistry.setPlayerSafeZoneEntries(PalimpsestWorldData.get(sl).getPlayerSafeZones());
         }
     }
 
@@ -132,9 +132,10 @@ public final class PalimpsestGameplayEvents {
                 data = data.withIntroPlayed();
                 player.setData(ModAttachments.PROGRESS, data);
                 PacketDistributor.sendToPlayer(player, new IntroTriggerPayload(0));
-                if (!player.getInventory().contains(new ItemStack(ModItems.SECTOR_TRANSLOCATOR.get()))) {
-                    player.getInventory().placeItemBackInInventory(new ItemStack(ModItems.SECTOR_TRANSLOCATOR.get()));
+                if (!player.getInventory().contains(new ItemStack(ModItems.SIGNAL_LOCATOR.get()))) {
+                    // v1.3.0 No starter Sector Translocator! Players use the Safe Zone Beacon early-game and unlock/craft the Translocator in Act II/III.
                     player.getInventory().placeItemBackInInventory(new ItemStack(ModItems.SIGNAL_LOCATOR.get()));
+                    player.getInventory().placeItemBackInInventory(new ItemStack(ModItems.STRUCTURAL_SCRAP.get(), 6));
                     player.getInventory().placeItemBackInInventory(new ItemStack(ModItems.RATION_BAR.get(), 4));
                     player.getInventory().placeItemBackInInventory(new ItemStack(ModItems.CONDENSED_CANTEEN.get(), 1));
                     player.getInventory().placeItemBackInInventory(new ItemStack(ExpansionWeapons.NET_GENE_SCANNER.get(), 1));

@@ -1,5 +1,7 @@
 package com.palimpsest.data;
 
+import com.palimpsest.worldgen.SafeZoneRegistry;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
@@ -12,19 +14,23 @@ import java.util.Collections;
 import java.util.List;
 
 /**
- * Multiplayer-persistent World SavedData for Ending B [INTEGRAR]:
- * Stores players who voluntarily integrated into O PALIMPSEST so they manifest
- * as wandering Anomaly NPCs carrying their own username and exploration memories
- * for other players to encounter inside the Megastructure.
+ * Multiplayer-persistent World SavedData for:
+ *  - Ending B [INTEGRAR] wandering player memories
+ *  - v1.3.0 Named & Upgradeable Player-Built Safe Zone Bases (with 3D perimeter demarcation & map beacons!)
  */
 public class PalimpsestWorldData extends SavedData {
 
     private static final String DATA_NAME = "palimpsest_integrated_anomalies";
 
+    private static final String[] CALLSIGNS = {
+            "Base Alfa", "Posto Beta", "Refúgio Gama", "Cidadela Delta",
+            "Estação Ômega", "Baluarte Zero", "Abrigo Killy", "Enclave Norte"
+    };
+
     public record IntegratedMemory(String playerName, int sectorsExplored, int deepestLayer, String farewellLog) {}
 
     private final List<IntegratedMemory> integratedPlayers = new ArrayList<>();
-    private final List<net.minecraft.core.BlockPos> playerSafeZones = new ArrayList<>();
+    private final List<SafeZoneRegistry.PlayerSafeZone> playerSafeZones = new ArrayList<>();
     private boolean cycleSilenced = false;
 
     public static PalimpsestWorldData get(ServerLevel level) {
@@ -51,7 +57,11 @@ public class PalimpsestWorldData extends SavedData {
         ListTag szList = tag.getList("player_safe_zones", Tag.TAG_COMPOUND);
         for (int i = 0; i < szList.size(); i++) {
             CompoundTag e = szList.getCompound(i);
-            data.playerSafeZones.add(new net.minecraft.core.BlockPos(e.getInt("x"), e.getInt("y"), e.getInt("z")));
+            BlockPos bp = new BlockPos(e.getInt("x"), e.getInt("y"), e.getInt("z"));
+            String name = e.contains("name") ? e.getString("name") : CALLSIGNS[i % CALLSIGNS.length];
+            int radius = e.contains("radius") ? Math.max(10, Math.min(32, e.getInt("radius"))) : SafeZoneRegistry.PORTABLE_SAFE_RADIUS;
+            boolean perim = !e.contains("perimeter") || e.getBoolean("perimeter");
+            data.playerSafeZones.add(new SafeZoneRegistry.PlayerSafeZone(bp, name, radius, perim));
         }
         return data;
     }
@@ -70,31 +80,91 @@ public class PalimpsestWorldData extends SavedData {
         }
         tag.put("integrated", list);
         ListTag szList = new ListTag();
-        for (net.minecraft.core.BlockPos bp : playerSafeZones) {
+        for (SafeZoneRegistry.PlayerSafeZone z : playerSafeZones) {
             CompoundTag e = new CompoundTag();
-            e.putInt("x", bp.getX());
-            e.putInt("y", bp.getY());
-            e.putInt("z", bp.getZ());
+            e.putInt("x", z.pos().getX());
+            e.putInt("y", z.pos().getY());
+            e.putInt("z", z.pos().getZ());
+            e.putString("name", z.name());
+            e.putInt("radius", z.radius());
+            e.putBoolean("perimeter", z.showPerimeter());
             szList.add(e);
         }
         tag.put("player_safe_zones", szList);
         return tag;
     }
 
-    public void addPlayerSafeZone(net.minecraft.core.BlockPos pos) {
-        if (!playerSafeZones.contains(pos)) {
-            playerSafeZones.add(pos.immutable());
+    public SafeZoneRegistry.PlayerSafeZone getPlayerSafeZone(BlockPos pos) {
+        for (SafeZoneRegistry.PlayerSafeZone z : playerSafeZones) {
+            if (z.pos().equals(pos)) return z;
+        }
+        return null;
+    }
+
+    public SafeZoneRegistry.PlayerSafeZone addPlayerSafeZone(BlockPos pos) {
+        SafeZoneRegistry.PlayerSafeZone existing = getPlayerSafeZone(pos);
+        if (existing != null) return existing;
+        String name = CALLSIGNS[playerSafeZones.size() % CALLSIGNS.length];
+        SafeZoneRegistry.PlayerSafeZone created = new SafeZoneRegistry.PlayerSafeZone(
+                pos.immutable(), name, SafeZoneRegistry.PORTABLE_SAFE_RADIUS, true);
+        playerSafeZones.add(created);
+        setDirty();
+        return created;
+    }
+
+    public SafeZoneRegistry.PlayerSafeZone upgradeSafeZoneRadius(BlockPos pos) {
+        for (int i = 0; i < playerSafeZones.size(); i++) {
+            SafeZoneRegistry.PlayerSafeZone z = playerSafeZones.get(i);
+            if (z.pos().equals(pos)) {
+                int nextR = (z.radius() < 20) ? 20 : (z.radius() < 28 ? 28 : 28);
+                if (nextR == z.radius()) return z;
+                SafeZoneRegistry.PlayerSafeZone updated = new SafeZoneRegistry.PlayerSafeZone(z.pos(), z.name(), nextR, z.showPerimeter());
+                playerSafeZones.set(i, updated);
+                setDirty();
+                return updated;
+            }
+        }
+        return addPlayerSafeZone(pos);
+    }
+
+    public SafeZoneRegistry.PlayerSafeZone cycleSafeZoneCallsign(BlockPos pos) {
+        for (int i = 0; i < playerSafeZones.size(); i++) {
+            SafeZoneRegistry.PlayerSafeZone z = playerSafeZones.get(i);
+            if (z.pos().equals(pos)) {
+                int curIdx = 0;
+                for (int c = 0; c < CALLSIGNS.length; c++) {
+                    if (CALLSIGNS[c].equals(z.name())) { curIdx = c; break; }
+                }
+                String nextName = CALLSIGNS[(curIdx + 1) % CALLSIGNS.length];
+                SafeZoneRegistry.PlayerSafeZone updated = new SafeZoneRegistry.PlayerSafeZone(z.pos(), nextName, z.radius(), true);
+                playerSafeZones.set(i, updated);
+                setDirty();
+                return updated;
+            }
+        }
+        return addPlayerSafeZone(pos);
+    }
+
+    public SafeZoneRegistry.PlayerSafeZone toggleSafeZonePerimeter(BlockPos pos) {
+        for (int i = 0; i < playerSafeZones.size(); i++) {
+            SafeZoneRegistry.PlayerSafeZone z = playerSafeZones.get(i);
+            if (z.pos().equals(pos)) {
+                SafeZoneRegistry.PlayerSafeZone updated = new SafeZoneRegistry.PlayerSafeZone(z.pos(), z.name(), z.radius(), !z.showPerimeter());
+                playerSafeZones.set(i, updated);
+                setDirty();
+                return updated;
+            }
+        }
+        return addPlayerSafeZone(pos);
+    }
+
+    public void removePlayerSafeZone(BlockPos pos) {
+        if (playerSafeZones.removeIf(z -> z.pos().equals(pos))) {
             setDirty();
         }
     }
 
-    public void removePlayerSafeZone(net.minecraft.core.BlockPos pos) {
-        if (playerSafeZones.remove(pos)) {
-            setDirty();
-        }
-    }
-
-    public List<net.minecraft.core.BlockPos> getPlayerSafeZones() {
+    public List<SafeZoneRegistry.PlayerSafeZone> getPlayerSafeZones() {
         return Collections.unmodifiableList(playerSafeZones);
     }
 

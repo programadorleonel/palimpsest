@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "BEB",
+    "BVB",
+    "BEB"
+  ],
+  "key": {
+    "B": {
+      "item": "palimpsest:brass_alloy"
+    },
+    "E": {
+      "item": "palimpsest:energy_cell"
+    },
+    "V": {
+      "item": "palimpsest:steel_storage_locker"
+    }
+  },
+  "result": {
+    "id": "palimpsest:toha_cargo_vault",
+    "count": 1
+  }
+}

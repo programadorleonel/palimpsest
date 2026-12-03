@@ -40,6 +40,10 @@ public final class PalimpsestMenuKeys {
         Minecraft.getInstance().setScreen(new SectorTeleportScreen());
     }
 
+    public static void open3DMapClient() {
+        Minecraft.getInstance().setScreen(new SectorCodexScreen(0));
+    }
+
     public static void openLoreArchiveClient(com.palimpsest.worldgen.PalimpsestNoise.SectorType sector, int dossierIdx) {
         Minecraft.getInstance().setScreen(new LoreArchiveScreen(sector, dossierIdx));
     }
@@ -60,7 +64,7 @@ public final class PalimpsestMenuKeys {
         if (QUESTS_KEY.consumeClick()) {
             mc.setScreen(new PalimpsestQuestScreen());
         } else if (CODEX_KEY.consumeClick()) {
-            mc.setScreen(new SectorTeleportScreen());
+            mc.setScreen(new SectorCodexScreen(0));
         } else if (SYNTH_KEY.consumeClick()) {
             mc.setScreen(new SynthesizerScreen());
         } else if (CODEX_LOG_KEY.consumeClick()) {

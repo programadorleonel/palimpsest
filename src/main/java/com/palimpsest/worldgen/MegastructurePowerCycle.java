@@ -58,7 +58,7 @@ public final class MegastructurePowerCycle {
 
         if (!initializedZones) {
             initializedZones = true;
-            SafeZoneRegistry.setPlayerSafeZones(PalimpsestWorldData.get(level).getPlayerSafeZones());
+            SafeZoneRegistry.setPlayerSafeZoneEntries(PalimpsestWorldData.get(level).getPlayerSafeZones());
         }
 
         if (flickerTicks > 0) flickerTicks--;
@@ -154,7 +154,7 @@ public final class MegastructurePowerCycle {
 
     public static void syncToPlayer(ServerPlayer sp, ServerLevel level) {
         PalimpsestWorldData data = PalimpsestWorldData.get(level);
-        SafeZoneRegistry.setPlayerSafeZones(data.getPlayerSafeZones());
+        SafeZoneRegistry.setPlayerSafeZoneEntries(data.getPlayerSafeZones());
         PacketDistributor.sendToPlayer(sp, new WorldStateSyncPayload(
                 currentPhase, ticksRemaining, flickerTicks, data.getPlayerSafeZones()));
     }
@@ -185,6 +185,6 @@ public final class MegastructurePowerCycle {
         ticksRemaining = NOMINAL_DURATION;
         flickerTicks = 0;
         initializedZones = false;
-        SafeZoneRegistry.setPlayerSafeZones(java.util.List.of());
+        SafeZoneRegistry.setPlayerSafeZoneEntries(java.util.List.of());
     }
 }
